@@ -1,0 +1,15 @@
+/* ═══ 2. Hero ═══ */
+/* Más aire entre cabecera, titular, texto, botones y tablero (el tablero queda más abajo y se ve menos al cargar) */
+.home .hero__scene { padding-top: calc(clamp(3.5rem, 8vw, 6.5rem) + 4rem); }
+.hero--home .hero__copy > p { margin-top: 1.75rem; }
+.hero__paths { margin-top: 2.5rem; }
+/* Los botones entran después del texto, uno tras otro (la regla general de .hero__copy > * les quitaba el retraso y entraban detrás del splash) */
+.hero--home .hero__paths { animation: none; }
+.hero--home .hero__paths > .btn { animation: hIn 1s var(--ease-out) both; }
+.hero--home .hero__paths > .btn:nth-child(1) { animation-delay: 1.8s; }
+.hero--home .hero__paths > .btn:nth-child(2) { animation-delay: 1.95s; }
+.hero__card { margin-top: clamp(3rem, 6vw, 5rem); }
+.hero__card .shot { padding: 10px; background: rgb(255 255 255 / .62); border: 1px solid rgb(255 255 255 / .85); border-radius: 1.75rem;
+  backdrop-filter: var(--glass); -webkit-backdrop-filter: var(--glass);
+  box-shadow: 0 24px 60px -24px rgb(0 48 73 / .35), inset 0 1px 0 rgb(255 255 255 / .7); }
+.hero__card .shot img { border-radius: 1.15rem; }

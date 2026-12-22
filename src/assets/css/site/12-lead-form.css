@@ -1,0 +1,46 @@
+/* Cierre del Inicio: titular a la izquierda y formulario de segmentación en tarjeta blanca */
+.cta--form { text-align: left; padding: clamp(2.25rem, 5vw, 4rem) 0; }
+.cta__grid { display: grid; gap: 2rem; align-items: start; }
+.cta--form h2 { margin: 0; max-width: 16ch; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.25rem); line-height: 1.08; }
+.cta__lead { margin: 1.25rem 0 0; max-width: 30rem; font-size: var(--text-lead); color: #17395c; }
+.cta__points { display: grid; gap: .6rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.cta__points li { display: flex; align-items: center; gap: .6rem; font-weight: 500; color: #17395c; }
+.cta__points .i { flex: none; width: 1.5rem; height: 1.5rem; padding: .3rem; border-radius: 50%; background: var(--blue); color: #fff; }
+.cta__alt { margin: 1.5rem 0 0; color: #17395c; }
+.cta__alt a { font-weight: 600; color: var(--blue-ui); text-decoration: underline; text-underline-offset: .2em; }
+.leadcard { padding: clamp(1.25rem, 3vw, 2rem); border-radius: 1.5rem; background: #fff; border: 1px solid rgb(255 255 255 / .9); box-shadow: var(--shadow-float); color: var(--text); }
+.lead { display: grid; gap: 1rem; }
+.lead__grp { display: grid; gap: .6rem; min-width: 0; margin: 0; padding: 0; border: 0; }
+.lead__grp legend { padding: 0; margin-bottom: .5rem; font-weight: 600; color: var(--ink); }
+.lead__hint { font-weight: 400; color: var(--text-soft); }
+.lead__opts { display: flex; flex-wrap: wrap; gap: .5rem; }
+.lead__opt { position: relative; cursor: pointer; }
+.lead__opt input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.lead__opt span { display: inline-flex; align-items: center; min-height: 2.25rem; padding: 0 .9rem; border-radius: 999px; background: #eef4fa; border: 2px solid transparent; color: #2c4f6b; font-weight: 500; transition: background .2s, color .2s, border-color .2s; }
+.lead__opt:hover span { border-color: color-mix(in srgb, var(--blue) 35%, transparent); }
+.lead__opt input:checked + span { background: linear-gradient(180deg, var(--blue-light) 0%, var(--blue) 100%); color: #fff; }
+.lead__opt input:focus-visible + span { outline: 3px solid var(--blue-ui); outline-offset: 2px; }
+.lead__fields { display: grid; gap: 1rem; }
+.lead .fine { margin: 0; }
+.lead .field input { min-height: 3rem; }
+.lead .field label { margin-bottom: .25rem; }
+.lead__fields { gap: .75rem; }
+@media (min-width: 40rem) { .lead__fields { grid-template-columns: 1fr 1fr; } .lead__wide { grid-column: 1 / -1; } }
+@media (min-width: 62rem) { .cta__grid { grid-template-columns: 1fr 1.25fr; gap: 3rem; } .cta__copy { position: sticky; top: 7rem; } }
+
+/* Texto del formulario más compacto (el cierre pesaba demasiado frente al resto de la página) */
+.cta--form h2 { font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.5rem); }
+.cta__lead { margin-top: 1rem; font-size: 1rem; }
+.cta__points { margin-top: 1.5rem; font-size: .9375rem; }
+.cta__alt { margin-top: 1.25rem; font-size: .9375rem; }
+.leadcard { padding: clamp(1rem, 2.5vw, 1.5rem); font-size: .9375rem; }
+.lead { gap: .875rem; }
+.lead__grp legend { font-size: .875rem; }
+.lead__hint { font-size: .8125rem; }
+.lead__opt span { min-height: 2rem; padding: 0 .75rem; font-size: .875rem; }
+.lead__opts { gap: .4rem; }
+.lead .field label { font-size: .875rem; }
+.lead .field input { min-height: 2.75rem; font-size: .9375rem; }
+.lead .btn { min-height: 3rem; font-size: 1rem; }
+.lead .fine { font-size: .8125rem; line-height: 1.4; }
+.lead .sent { padding: .75rem 1rem; font-size: .875rem; }

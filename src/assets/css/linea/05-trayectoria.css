@@ -1,0 +1,31 @@
+/* ═══ 5. Trayectoria: titular fijo a la izquierda, texto que aparece palabra a palabra y cifras apiladas (js/animaciones.js) ═══ */
+.tray { padding-block: var(--section-y); }
+.tray__grid { display: grid; gap: 2.5rem; max-width: 64rem; margin-inline: auto; }
+.tray__img { width: 11rem; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r-piece); box-shadow: 0 18px 36px -24px rgb(0 48 73 / .45); }
+.tray h2 { margin-top: 1.5rem; }
+.tray__lead { max-width: 34rem; margin: 0; font-size: clamp(1.15rem, 1rem + .5vw, 1.45rem); line-height: 1.5; color: var(--ink); }
+.tray__lead .tw { transition: opacity .25s, color .25s; }
+.tray__lead .tw:not(.is-on) { opacity: .18; }
+.tray__lead .tw.is-hl { color: var(--blue); }
+.tray__lead .tw.is-front { color: var(--blue-light); }
+.tray__nums { margin: 3rem 0 0; padding: 0; list-style: none; }
+.tray__nums li { padding-block: 1.75rem; border-top: 1px solid var(--tint-15); }
+.tray__nums li:last-child { border-bottom: 1px solid var(--tint-15); }
+.tray__nums b { display: block; font-family: var(--font-title); font-weight: 400; font-size: clamp(4rem, 3rem + 4vw, 6.5rem); line-height: 1; letter-spacing: -.04em; color: var(--ink); }
+.tray__nums p { margin: .6rem 0 0; color: var(--text-soft); }
+@media (min-width: 56rem) {
+  .tray__grid { grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+  .tray__side { position: sticky; top: 7rem; }
+}
+/* Entrada: titular con barrido de color, foto que se descubre y cifras escalonadas */
+.has-sweep .tray h2 > span { color: transparent; -webkit-background-clip: text; background-clip: text;
+  background-image: linear-gradient(90deg, var(--c) 0 40%, var(--blue-light) 50%, transparent 60%); background-size: 260% 100%; background-position: 100% 0;
+  filter: blur(10px); translate: 0 .25em; transition: background-position 1.4s var(--ease), filter 1s ease, translate 1s var(--ease); }
+.has-sweep .tray h2 > span:last-child { transition-delay: .25s; }
+.has-sweep .tray__side.is-swept h2 > span { background-position: 0 0; filter: none; translate: 0 0; }
+.has-sweep .tray__img { clip-path: inset(0 100% 0 0 round 1rem); transition: clip-path 1.1s var(--ease); }
+.has-sweep .tray__side.is-swept .tray__img { clip-path: inset(0 0 0 0 round 1rem); }
+.has-sweep .tray__nums li { opacity: 0; translate: 0 2.5rem; transition: opacity .8s ease, translate .9s var(--ease); }
+.has-sweep .tray__nums li:nth-child(2) { transition-delay: .18s; }
+.has-sweep .tray__nums li:nth-child(3) { transition-delay: .36s; }
+.has-sweep .tray__nums.is-swept li { opacity: 1; translate: 0 0; }

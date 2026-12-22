@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="es">
+{% include "partials/head.njk" %}
+<body{% if bodyClass %} class="{{ bodyClass }}"{% endif %}>
+{{ content | safe }}
+  {% include "partials/scripts.njk" %}
+</body>
+</html>

@@ -1,0 +1,127 @@
+/* ==========================================================================
+   Button (componente ArrowFillButton) — todo .btn; NO aplica a .link
+   Estructura: .btn > .btn__label + .btn__fill + .btn__over>span + .btn__ic>(.btn__in + .btn__out)
+   Variables: --b fondo · --t texto · --f círculo/relleno · --ft texto y flecha sobre el relleno
+   Referencia: src/components/ui/arrow-fill-button.tsx (misma geometría, easing y 450 ms)
+   ========================================================================== */
+.btn {
+  --b: linear-gradient(180deg, var(--orange-light) 0%, var(--orange) 100%); --t: #003049; --f: #003049; --ft: #fff;
+  --h: 3rem; --ir: .35rem; --ic: calc(var(--h) - 2 * var(--ir)); --px: 1.75rem;
+  --ease-afb: cubic-bezier(.785, .135, .15, .86); --dur: .45s;
+  position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center;
+  height: var(--h); min-height: 0; border: 0; border-radius: 999px; white-space: nowrap; line-height: 1; font-weight: 500;
+  padding: 0 calc(var(--ic) + var(--ir) + 1.1rem) 0 var(--px); background: var(--b); color: var(--t);
+  backdrop-filter: none; -webkit-backdrop-filter: none; text-decoration: none;
+  transition: transform .25s, box-shadow .25s;
+}
+.btn:hover { transform: none; }
+.btn--blue, .btn--grad { --b: linear-gradient(180deg, var(--blue-light) 0%, var(--blue) 100%); --t: #fff; --f: var(--orange); --ft: #003049; }
+.btn--paper, .btn--glass { --b: #fff; --t: #003049; --f: var(--blue); --ft: #fff; }
+.btn--line { --b: #fff; --t: var(--blue); --f: var(--blue); --ft: #fff; box-shadow: inset 0 0 0 2px var(--blue); }
+.btn--lg { --h: 3.5rem; --px: 2rem; font-size: 1.0625rem; }
+.btn--sm { --h: 2.75rem; --px: 1.25rem; }
+.btn--block { width: 100%; }
+
+.btn__label { position: relative; z-index: 1; padding-bottom: 1px; }
+.btn__fill { position: absolute; z-index: 2; pointer-events: none; border-radius: 999px; background: var(--f);
+  inset: calc((100% - var(--ic)) / 2) var(--ir) calc((100% - var(--ic)) / 2) calc(100% - var(--ir) - var(--ic));
+  transition: inset var(--dur) var(--ease-afb), background-color var(--dur) var(--ease-afb); }
+.btn__over { position: absolute; inset: 0; z-index: 2; pointer-events: none; display: flex; align-items: center;
+  padding: 0 calc(var(--ic) + var(--ir) + 1.1rem) 0 var(--px); color: var(--ft); white-space: nowrap;
+  clip-path: inset(calc((100% - var(--ic)) / 2) var(--ir) calc((100% - var(--ic)) / 2) calc(100% - var(--ir) - var(--ic)));
+  transition: clip-path var(--dur) var(--ease-afb), color var(--dur) var(--ease-afb); }
+.btn__over span { padding-bottom: 1px; }
+.btn__ic { position: absolute; z-index: 3; pointer-events: none; right: var(--ir); top: 50%; width: var(--ic); height: var(--ic);
+  transform: translateY(-50%); border-radius: 50%; overflow: hidden; color: var(--ft); }
+.btn__ic i { position: absolute; left: 50%; top: 50%; width: 1.25rem; height: 1.25rem; display: block;
+  transition: transform var(--dur) var(--ease-afb); }
+.btn__ic svg { display: block; width: 100%; height: 100%; }
+.btn__in { transform: translate(-170%, -50%) scale(0); }
+.btn__out { transform: translate(-50%, -50%); }
+
+@media (hover: hover) {
+  .btn:hover .btn__fill { inset: 0; }
+  .btn:hover .btn__over { clip-path: inset(0 0 0 0); }
+  .btn:hover .btn__in { transform: translate(-50%, -50%) scale(1); }
+  .btn:hover .btn__out { transform: translate(70%, -50%) scale(0); }
+}
+.btn:focus-visible .btn__fill, .btn[data-pressed="true"] .btn__fill { inset: 0; }
+.btn:focus-visible .btn__over, .btn[data-pressed="true"] .btn__over { clip-path: inset(0 0 0 0); }
+.btn:focus-visible .btn__in, .btn[data-pressed="true"] .btn__in { transform: translate(-50%, -50%) scale(1); }
+.btn:focus-visible .btn__out, .btn[data-pressed="true"] .btn__out { transform: translate(70%, -50%) scale(0); }
+.btn:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .btn__fill, .btn__over, .btn__ic i { transition: none; }
+}
+/* Button: gana a los ajustes sueltos anteriores (hero, header, tarjetas de plan) */
+.btn.btn { min-height: 0; height: var(--h); border-radius: 999px; padding: 0 calc(var(--ic) + var(--ir) + 1.1rem) 0 var(--px); }
+.btn.btn.btn--block { width: 100%; }
+@media (max-width: 40rem) { .hd__act .btn.btn { --px: 1rem; } }
+/* Button naranja: círculo y relleno blanco (texto y flecha en azul oscuro por contraste) */
+.btn--primary, .btn--ink { --f: #fff; --ft: #003049; }
+
+[hidden] { display: none !important; }
+
+/* Precios: frecuencia de pago como interruptor secundario (el selector de negocio sigue siendo el control principal) */
+.bill { display: inline-flex; align-items: center; gap: .75rem; font-family: "Figtree", system-ui, sans-serif; font-size: 1rem; }
+.bill__l { color: #2c4f6b; }
+.bill__l.is-on { color: #003049; font-weight: 600; }
+.bill__sw { position: relative; width: 3rem; height: 1.75rem; padding: 0; border: 0; border-radius: 999px; background: rgb(0 48 73 / .25); cursor: pointer; transition: background .3s; }
+.bill__sw::after { content: ""; position: absolute; top: .25rem; left: .25rem; width: 1.25rem; height: 1.25rem; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgb(0 48 73 / .3); transition: transform .3s; }
+.bill__sw[aria-checked="true"] { background: var(--blue); }
+.bill__sw[aria-checked="true"]::after { transform: translateX(1.25rem); }
+.bill__sw:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) { .bill__sw, .bill__sw::after { transition: none; } }
+
+/* Precios (versión B) más limpia: fondo casi blanco, sin degradado azul, selector sin borde ni sombra */
+.hero--plans { background: linear-gradient(180deg, var(--tint-6) 0%, #ffffff 100%); }
+.hero--plans h1 { color: #003049; }
+.hero--plans .hero__copy p { color: #3c5a73; }
+#seg-negocio { background: var(--tint-10); border-color: transparent; box-shadow: none; }
+#seg-negocio button { color: #17395c; }
+#seg-negocio button[aria-pressed="true"] { background: var(--blue); color: #fff; }
+#seg-q { color: #3c5a73; }
+
+/* Precios B: sin caja ni degradado en el encabezado, todo sobre blanco */
+.hero--plans { background: #fff; border-radius: 0; }
+#seg-q { font-size: 1rem; }
+#panel-b .note { color: #3c5a73; font-weight: 400 !important; }
+.hero--plans { background: transparent; }
+
+/* Precios en el Inicio: banda sin degradado azul, sin caja redondeada */
+.pricing__band { margin: 0; border-radius: 0; background: linear-gradient(180deg, var(--tint-6) 0%, #ffffff 100%); }
+.pricing__band h2 em { color: var(--blue); }
+.pricing__band .head p { color: #3c5a73; }
+#seg-q { color: #3c5a73; }
+
+/* Pregunta del selector: se mantiene para lectores de pantalla, sin mostrarse */
+#seg-q { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* Agencias y hoteles: mismo panel que el resto de bloques con fondo (.hero, .cta): contenido, 2 rem de radio, degradado cielo */
+.band-ah { margin: 0 .75rem; border-radius: 2rem; padding: clamp(3rem, 6vw, 5rem) 0; color: var(--ink);
+  background: radial-gradient(60% 60% at 50% 0%, rgb(255 255 255 / .5), transparent 70%), var(--sky); }
+.band-ah .head h2 em { color: var(--blue-ui); }
+.band-ah .head p { color: #17395c; }
+
+/* Autorizado y certificado: dentro del hero, al fondo, con fundido al cielo. Aparece con el scroll (js/site.js);
+   sin JS o con movimiento reducido se ve siempre. */
+.hero__trust { position: absolute; left: 0; right: 0; bottom: 0; z-index: 6; display: grid; gap: 1.25rem; text-align: center;
+  padding: 6rem 1rem 5.5rem; background: linear-gradient(180deg, rgb(227 243 251 / 0) 0%, var(--tint-10) 60%); will-change: opacity, transform; }
+.hero__trust h2 { margin: 0; font-family: "Figtree", system-ui, sans-serif; font-size: 1rem; font-weight: 500; color: #17395c; letter-spacing: 0; }
+.hero__trust .proof__logos { justify-content: center; gap: 1rem clamp(2rem, 7vw, 5.5rem); }
+.hero__trust .proof__logos img { height: 2.25rem; max-width: 9rem; }
+
+/* Logos en bucle: dos grupos idénticos que se desplazan -50 %; bordes con fundido */
+.hero__trust .trk { display: flex; width: min(100%, 46rem); margin-inline: auto; overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.hero__trust .trk .proof__logos { flex: none; flex-wrap: nowrap; justify-content: flex-start; gap: 4rem; padding-right: 4rem; margin: 0; list-style: none;
+  min-width: 100%; animation: trk 24s linear infinite; }
+.hero__trust .trk .proof__logos li { flex: none; }
+.hero__trust .trk:hover .proof__logos { animation-play-state: paused; }
+@keyframes trk { to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .hero__trust .trk { -webkit-mask-image: none; mask-image: none; justify-content: center; }
+  .hero__trust .trk .proof__logos { animation: none; min-width: 0; }
+  .hero__trust .trk .proof__logos[aria-hidden="true"], .hero__trust .trk .proof__logos li[aria-hidden="true"] { display: none; }
+}

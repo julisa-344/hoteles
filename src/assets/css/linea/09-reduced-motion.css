@@ -1,0 +1,9 @@
+/* ═══ 10. Movimiento reducido: todo queda en su estado final y quieto ═══ */
+@media (prefers-reduced-motion: reduce) {
+  .hero--home .hero__paths > .btn, .phero__copy > *, .phero__vis { animation: fade .6s ease both; }
+  .ticker { flex-wrap: wrap; justify-content: center; -webkit-mask-image: none; mask-image: none; }
+  .ticker__list { flex-wrap: wrap; justify-content: center; gap: 1rem 2rem; min-width: 0; padding: 0 1rem; animation: none; }
+  .ticker__list[aria-hidden="true"] { display: none; }
+  .tray__lead .tw { opacity: 1 !important; transition: none; }
+  .is-play, .is-play * { animation-duration: 1ms !important; animation-delay: 0s !important; }
+}

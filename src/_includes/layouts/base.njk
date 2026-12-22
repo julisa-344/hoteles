@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es">
+{% include "partials/head.njk" %}
+<body{% if bodyClass %} class="{{ bodyClass }}"{% endif %}>
+  {%- if splash %}
+  <div class="splash" id="splash" aria-hidden="true"><div class="splash__in"><img class="splash__logo" src="{{ site.logo }}" alt="" width="131" height="48"><div class="splash__bar"><i></i></div></div></div>
+  {%- endif %}
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  {% include "partials/sprite.njk" %}
+  {% include "partials/header.njk" %}
+{{ content | safe }}
+  {% include "partials/footer.njk" %}
+  {% include "partials/scripts.njk" %}
+</body>
+</html>

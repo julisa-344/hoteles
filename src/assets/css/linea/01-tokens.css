@@ -1,0 +1,59 @@
+/* Línea gráfica del rediseño (11 dic 2026): cielo despejado. La usan el Inicio y las páginas de producto (ventas.html); se carga después de site.css.
+   Guía: claude.ai/artifact/VPiTX5qdA22jfVUmn7GqS2
+
+   Índice
+   1. Tokens y piezas compartidas   (esquinas, íconos, botones, titular editorial, corte 45°, anillo, barrido de titulares)
+   2. Hero                          (ventana de vidrio)
+   3. Módulos                       (diagrama sobre cielo claro)
+   4. Lo que tu comercio necesita   (contador + carrusel de fotos)
+   5. Trayectoria                   (texto palabra a palabra y cifras)
+   6. Cómo empezar                  (recorrido con escenario fijo y vistas previas animadas)
+   7. Precios y Agencias            (plan elegido y destacado)
+   8. Preguntas frecuentes          (lista numerada)
+   9. Páginas de producto           (hero interno, cintillo, flujo en tres tarjetas, foto con texto, comprobantes en 4 columnas, lista de conexiones)
+   10. Movimiento reducido */
+
+/* ═══ 1. Tokens y piezas compartidas ═══ */
+:root {
+  --cut-size: 48px;
+  --text-muted: #6f8299;
+  --glass: saturate(180%) blur(18px);
+  --shadow-blue: 0 30px 60px -40px rgb(0 80 184 / .45);
+  /* Escala de esquinas: paneles 2rem, tarjetas 1.5rem, piezas 1rem; botones, etiquetas y controles siempre redondos */
+  --r-panel: 2rem;
+  --r-card: 1.5rem;
+  --r-piece: 1rem;
+}
+body.home { overflow-x: clip; }
+
+/* Íconos del sprite del HTML (<svg class="i"><use href="#i-…"/></svg>) */
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.i { flex: none; width: 1.1rem; height: 1.1rem; }
+
+/* Botones naranjas con el círculo azul de marca y la flecha blanca */
+.btn--primary, .btn--ink { --f: var(--blue); --ft: #fff; }
+/* Cabecera compacta: sin círculo ni relleno, la capa de texto del relleno no debe asomar en blanco */
+@media (max-width: 40rem) { .hd__act .btn .btn__over { display: none; } }
+
+/* Titular editorial en dos líneas, alineado a la izquierda: la primera en tinta, la segunda en azul (Comercio, Trayectoria y Preguntas frecuentes) */
+.h-big, .tray h2 { margin: 0; text-align: left; font-family: var(--font-title); font-weight: 300; font-size: clamp(2.4rem, 1.6rem + 3vw, 4.25rem);
+  line-height: 1.02; letter-spacing: -.035em; }
+.h-big span, .tray h2 > span { --c: var(--ink); display: block; color: var(--c); }
+.h-big span + span, .tray h2 > span:last-child { --c: var(--blue); }
+
+/* Corte a 45° (el asta de la b) */
+.plan--feat { clip-path: polygon(var(--cut-size) 0, 100% 0, 100% 100%, 0 100%, 0 var(--cut-size)); }
+
+/* Anillo de marca (web/assets/anillo.svg) como marca de agua: la b en tinte muy tenue y la cuña naranja suave */
+.anillo { position: absolute; z-index: -1; left: -9rem; bottom: -3rem; width: 26rem; height: auto; pointer-events: none; }
+.anillo__b { fill: var(--tint-10); }
+.anillo__o { fill: var(--orange); opacity: .5; }
+@media (max-width: 48rem) { .anillo { width: 16rem; left: -7rem; bottom: auto; top: 2rem; } }
+
+/* Titulares de sección: salen del desenfoque con una máscara que avanza (js/animaciones.js añade .h-sweep e .is-swept) */
+.has-sweep h2.h-sweep { animation: none !important; opacity: 1 !important; position: relative;
+  -webkit-mask-image: linear-gradient(90deg, #000 0 40%, rgb(0 0 0 / .35) 50%, transparent 60%); mask-image: linear-gradient(90deg, #000 0 40%, rgb(0 0 0 / .35) 50%, transparent 60%);
+  -webkit-mask-size: 260% 100%; mask-size: 260% 100%; -webkit-mask-position: 100% 0; mask-position: 100% 0;
+  filter: blur(10px); translate: 0 .2em;
+  transition: -webkit-mask-position 1.4s var(--ease), mask-position 1.4s var(--ease), filter 1s ease, translate 1s var(--ease); }
+.has-sweep h2.h-sweep.is-swept { -webkit-mask-position: 0 0; mask-position: 0 0; filter: none; translate: 0 0; }

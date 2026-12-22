@@ -1,0 +1,40 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  {%- if noindex %}
+  <meta name="robots" content="noindex">
+  {%- endif %}
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta name="theme-color" content="{{ site.themeColor }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:locale" content="{{ site.locale }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="{{ site.favicon }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="{{ site.fontsUrl }}">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  {%- for sheet in css %}
+  {%- if styles[sheet] %}
+  {%- for part in styles[sheet] %}
+  <link rel="stylesheet" href="/assets/css/{{ part }}">
+  {%- endfor %}
+  {%- else %}
+  <link rel="stylesheet" href="/assets/css/{{ sheet }}">
+  {%- endif %}
+  {%- endfor %}
+  {%- if page.url == "/" %}
+  <script type="application/ld+json">{{ organization | dump | safe }}</script>
+  {%- endif %}
+  <script>document.documentElement.classList.add("js")</script>
+  {%- if splash %}
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("splashing");</script>
+  {%- endif %}
+  <script src="/assets/js/dev-flag.js"></script>
+</head>

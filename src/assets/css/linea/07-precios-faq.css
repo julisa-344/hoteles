@@ -1,0 +1,35 @@
+/* ═══ 7. Precios y Agencias ═══ */
+.opt, .mod2 { border-radius: var(--r-card); }
+.opt:hover, .mod2:hover { border-color: var(--tint-30); }
+.plan--feat { border-color: var(--tint-15); }
+/* El plan elegido se vuelve la tarjeta destacada azul */
+.opt[aria-checked="true"] { color: #fff; border-color: transparent;
+  background: radial-gradient(80% 50% at 50% 0%, rgb(255 255 255 / .28), transparent 70%), linear-gradient(180deg, var(--blue-light), var(--blue)); }
+.opt[aria-checked="true"] .opt__price small, .opt[aria-checked="true"] .opt__det, .opt[aria-checked="true"] .opt__top b { color: #fff; }
+.opt[aria-checked="true"] .mx__ic { background: rgb(255 255 255 / .18); border: 1px solid rgb(255 255 255 / .5); }
+.band-ah__cta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .5rem 1.5rem; margin-top: 2rem; }
+
+/* ═══ 8. Preguntas frecuentes: titular fijo a la izquierda y lista numerada sin cajas, separada por filetes ═══ */
+/* Dos columnas: título fijo a la izquierda y lista a la derecha (también en .split2 de las páginas de producto) */
+.faq2, .split2 { position: relative; isolation: isolate; display: grid; gap: 2rem; }
+.faq2__side { display: grid; align-content: start; justify-items: start; }
+.faq2 .faq { counter-reset: q; gap: 0; max-width: none; margin: 0; border-top: 1px solid var(--tint-15); }
+.faq2 .faq details, .faq2 .faq details[open] { counter-increment: q; background: none; border: 0; border-bottom: 1px solid var(--tint-15); border-radius: 0; box-shadow: none; }
+.faq2 .faq summary { display: grid; grid-template-columns: 2.75rem 1fr auto; gap: 1rem; align-items: center; min-height: 4.75rem; padding: 1rem 0;
+  font-size: 1.15rem; font-weight: 500; transition: color .25s; }
+.faq2 .faq summary::before { content: counter(q, decimal-leading-zero); font-family: var(--font-title); font-weight: 300; font-size: 1.1rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.faq2 .faq summary::after { width: 2.5rem; height: 2.5rem; border-radius: 50%; transform: none; transition: background-color .3s;
+  background: var(--tint-10) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230050b8' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center / 1.1rem no-repeat; }
+.faq2 .faq summary:hover, .faq2 .faq details[open] summary, .faq2 .faq details[open] summary::before { color: var(--blue); }
+.faq2 .faq details[open] summary::after { transform: none; background-color: var(--blue);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M5 12h14'/%3E%3C/svg%3E"); }
+.faq2 .faq summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: .5rem; }
+.faq2 .faq .ans { padding: 0 3.5rem 1.5rem 3.75rem; font-size: 1.05rem; line-height: 1.65; }
+@media (min-width: 56rem) {
+  .faq2, .split2 { grid-template-columns: 1fr 1.6fr; gap: 4rem; align-items: start; }
+  .faq2__side { position: sticky; top: 7rem; }
+}
+@media (max-width: 40rem) {
+  .faq2 .faq summary { grid-template-columns: 2rem 1fr auto; font-size: 1.05rem; }
+  .faq2 .faq .ans { padding: 0 0 1.25rem 3rem; }
+}

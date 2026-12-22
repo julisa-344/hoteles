@@ -1,0 +1,20 @@
+export default {
+  name: "Bisnes Hotel",
+  brand: "Bisnes",
+  legalName: "Yarkan SAC",
+  url: process.env.SITE_URL || "http://localhost:8766",
+  mainUrl: process.env.MAIN_URL || "https://bisnes.pe",
+  appLoginUrl: process.env.LOGIN_URL || "https://bisnes.pe/login/",
+  locale: "es_PE",
+  themeColor: "#0050b8",
+  logo: "/assets/img/brand/logo.svg",
+  favicon: "/assets/img/brand/bisnes-b.svg",
+  year: new Date().getFullYear(),
+  social: [
+    { label: "LinkedIn", icon: "M6.5 9.5H4V20h2.5V9.5ZM5.2 4a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2ZM20 20h-2.5v-5.4c0-1.6-.6-2.5-1.8-2.5-1 0-1.5.7-1.7 1.4-.1.2-.1.6-.1.9V20h-2.5V9.5H14v1.7c.4-.7 1.3-1.9 3.2-1.9 2.3 0 4 1.5 4 4.8V20Z", href: "" },
+    { label: "Facebook", icon: "M14 8.5V6.9c0-.8.2-1.2 1.3-1.2H17V3h-2.4C11.9 3 10.7 4.5 10.7 6.7v1.8H8.5V11h2.2v10H14V11h2.4l.4-2.5H14Z", href: "" },
+    { label: "Instagram", icon: "M12 7.8A4.2 4.2 0 1 0 12 16.2 4.2 4.2 0 0 0 12 7.8Zm0 6.9a2.7 2.7 0 1 1 0-5.4 2.7 2.7 0 0 1 0 5.4ZM16.9 6.2a1 1 0 1 0 0 2 1 1 0 0 0 0-2ZM12 3c-2.4 0-2.7 0-3.7.1-2.6.1-4 1.6-4.2 4.2C4 8.3 4 8.6 4 12s0 3.7.1 4.7c.1 2.6 1.6 4 4.2 4.2 1 .1 1.3.1 3.7.1s2.7 0 3.7-.1c2.6-.1 4-1.6 4.2-4.2.1-1 .1-1.3.1-4.7s0-3.7-.1-4.7c-.1-2.6-1.6-4-4.2-4.2C14.7 3 14.4 3 12 3Zm0 1.6c2.4 0 2.7 0 3.6.1 1.7.1 2.5.9 2.6 2.6.1.9.1 1.2.1 3.7s0 2.8-.1 3.7c-.1 1.7-.9 2.5-2.6 2.6-.9.1-1.2.1-3.6.1s-2.7 0-3.6-.1c-1.7-.1-2.5-.9-2.6-2.6-.1-.9-.1-1.2-.1-3.7s0-2.8.1-3.7c.1-1.7.9-2.5 2.6-2.6.9-.1 1.2-.1 3.6-.1Z", href: "" },
+    { label: "YouTube", icon: "M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z", href: "" },
+  ],
+  fontsUrl: "https://fonts.googleapis.com/css2?family=Figtree:wght@300..700&family=Outfit:wght@200..400&family=Righteous&display=swap",
+};

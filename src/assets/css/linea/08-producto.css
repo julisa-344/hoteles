@@ -1,0 +1,81 @@
+/* ═══ 9. Páginas de producto ═══ */
+/* Hero de página interna: dos columnas sobre el mismo cielo del Inicio, sin escenario fijo ni splash */
+.phero { position: relative; isolation: isolate; overflow: hidden; border-radius: 0 0 var(--r-panel) var(--r-panel);
+  padding: calc(5rem + clamp(2.5rem, 6vw, 4.5rem)) 0 calc(clamp(4rem, 8vw, 6.5rem) + 4.5rem); }
+.phero .ticker { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; border-top: 1px solid rgb(255 255 255 / .7);
+  background: rgb(255 255 255 / .4); backdrop-filter: var(--glass); -webkit-backdrop-filter: var(--glass); }
+.phero__grid { display: grid; gap: 3.5rem; align-items: center; }
+.crumbs { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.5rem; font-size: 1rem; color: #17395c; }
+.crumbs a { color: var(--blue); text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; }
+.phero__lead { max-width: 32rem; margin: 1.5rem 0 0; font-size: var(--text-lead); line-height: 1.6; color: #17395c; }
+.phero__note { margin: 1rem 0 0; font-size: 1rem; color: #3c5a73; }
+.phero__cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.25rem; }
+.phero__copy > * { animation: hIn 1s var(--ease-out) both; }
+.phero__copy > :nth-child(2) { animation-delay: .1s; }
+.phero__copy > :nth-child(3) { animation-delay: .25s; }
+.phero__copy > :nth-child(4) { animation-delay: .4s; }
+.phero__vis { position: relative; width: min(30rem, 100%); justify-self: center; animation: hIn 1.1s var(--ease-out) .3s both; }
+.phero__win { padding: 10px; border: 1px solid rgb(255 255 255 / .85); border-radius: var(--r-card); background: rgb(255 255 255 / .62);
+  backdrop-filter: var(--glass); -webkit-backdrop-filter: var(--glass); box-shadow: 0 24px 60px -24px rgb(0 48 73 / .35), inset 0 1px 0 rgb(255 255 255 / .7); }
+.phero__vis--gif { width: min(36rem, 100%); min-width: 0; }
+.phero__gif { display: block; width: 100%; height: auto; border-radius: var(--r-piece); }
+@media (min-width: 64rem) { .phero__grid { grid-template-columns: 1.1fr 1fr; gap: 4rem; } .phero__vis { justify-self: end; } }
+
+/* De la cotización al despacho: tres tarjetas en fila que se reproducen una tras otra (js/flujo.js); la línea une los números */
+.flow3 { --p: 0; --card-h: 17rem; position: relative; display: grid; gap: 2.5rem; margin: 0; padding: 0; list-style: none; }
+.flow3__item { display: grid; gap: 1.25rem; align-content: start; }
+.flow3__card { position: relative; display: grid; place-items: start center; grid-template-rows: 100%; height: var(--card-h); padding: 1.5rem; border: 1px solid var(--tint-15);
+  border-radius: var(--r-card); background: linear-gradient(180deg, var(--tint-30), #fff 85%); box-shadow: var(--shadow-blue); transition: opacity .6s var(--ease); }
+.flow3__card .m { width: 100%; max-width: 18rem; align-self: stretch; }
+.is-anim .flow3__item:not(.is-on) .flow3__card { opacity: .45; }
+.flow3__meta { display: grid; justify-items: start; gap: .35rem; }
+.flow3__n { position: relative; z-index: 1; display: grid; margin-bottom: .6rem; place-items: center; width: 2.5rem; height: 2.5rem; border: 1px solid var(--tint-30);
+  border-radius: 50%; background: #fff; color: var(--blue); font-weight: 600; transition: background-color .4s, color .4s, border-color .4s; }
+.flow3__item.is-on .flow3__n { border-color: var(--blue); background: var(--blue); color: #fff; }
+.flow3__meta h3 { margin: 0; font-family: var(--font-title); font-weight: 400; font-size: 1.5rem; color: var(--ink); }
+.flow3__meta p { max-width: 22rem; margin: 0; color: var(--text-soft); }
+@media (min-width: 52rem) {
+  .flow3 { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .flow3::before, .flow3::after { content: ""; position: absolute; top: calc(var(--card-h) + 1.25rem + 1.25rem); left: 1.25rem; right: calc((100% - 3rem) / 3 - 1.25rem);
+    height: 2px; background: var(--tint-15); }
+  .flow3::after { background: var(--blue); transform-origin: left; transform: scaleX(var(--p)); transition: transform 1s var(--ease-out); }
+}
+
+/* Cintillo al pie del hero, en vidrio sobre el cielo: dos listas iguales que se desplazan en bucle (mismo movimiento que los logos del Inicio) */
+.ticker { display: flex; overflow: hidden; padding: 1rem 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.ticker__list { display: flex; flex: none; align-items: center; gap: 2.5rem; min-width: 100%; margin: 0; padding: 0 2.5rem 0 0; list-style: none; animation: trk 40s linear infinite; }
+.ticker__list li { display: flex; flex: none; align-items: center; gap: 2.5rem; font-family: var(--font-title); font-weight: 300;
+  font-size: clamp(1.1rem, 1rem + .5vw, 1.4rem); letter-spacing: -.01em; color: var(--ink); white-space: nowrap; }
+.ticker__list li:nth-child(even) { color: var(--blue); }
+.ticker__list li::after { content: ""; width: .4rem; height: .4rem; border-radius: 50%; background: var(--orange); }
+.ticker:hover .ticker__list { animation-play-state: paused; }
+
+/* Foto con texto al lado (Guías de remisión) y foto bajo el titular de «Cada venta, conectada»: corte 45° */
+.feat { display: grid; gap: 3rem; align-items: center; }
+.feat__media, .split2__media { position: relative; margin: 0; }
+.feat__media img, .split2__media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r-card);
+  clip-path: polygon(var(--cut-size) 0, 100% 0, 100% 100%, 0 100%, 0 var(--cut-size)); }
+.feat__copy { display: grid; justify-items: start; gap: 1.25rem; }
+.feat__copy .tag { margin-bottom: 0; }
+.split2__media { width: 100%; max-width: 26rem; margin-top: 2rem; }
+@media (min-width: 64rem) { .split2 { align-items: stretch; } .split2 .conn { align-self: end; } }
+@media (min-width: 64rem) { .feat { grid-template-columns: 1fr 1fr; gap: 5rem; } }
+
+/* Tarjetas en cuatro columnas (comprobantes) y número dentro del ícono (pasos de activación) */
+@media (min-width: 64rem) { .bento--4 { grid-template-columns: repeat(4, 1fr); } }
+.card__n { font-family: var(--font-title); font-size: 1.25rem; font-weight: 500; }
+
+/* Lista numerada de lo que se conecta con cada venta: mismo ritmo que las preguntas frecuentes */
+.conn { counter-reset: c; display: grid; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--tint-15); }
+.conn > li { counter-increment: c; display: grid; grid-template-columns: 2.75rem 1fr; gap: .25rem 1rem; padding: 1.5rem 0; border-bottom: 1px solid var(--tint-15); }
+.conn > li::before { content: counter(c, decimal-leading-zero); grid-row: span 2; font-family: var(--font-title); font-weight: 300; font-size: 1.1rem; line-height: 1.6; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.conn h3 { margin: 0; font-family: var(--font-title); font-weight: 400; font-size: 1.35rem; color: var(--ink); }
+.conn p { margin: 0; color: var(--text-soft); }
+.conn > li > div { display: grid; gap: .75rem; color: var(--text-soft); }
+.conn > li > div ol, .conn > li > div ul { list-style: revert; display: grid; gap: .5rem; margin: 0; padding-left: 1.25rem; }
+.conn > li > div p + p { margin-top: 0; }
+.conn a { color: var(--blue); text-decoration: underline; text-underline-offset: .2em; }
+.conn em { font-style: normal; font-weight: var(--weight-strong); color: var(--blue); }
+@media (max-width: 40rem) { .conn > li { grid-template-columns: 2rem 1fr; } }

@@ -1,0 +1,57 @@
+/* ── Animaciones de entrada ─────────────────────────────
+   Con JS: los .rv parten ocultos y entran al aparecer en pantalla. */
+@keyframes rise { from { opacity: 0; transform: translateY(40px) scale(.97); filter: blur(12px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.js .rv, .js .w { opacity: 0; }
+.js .rv.is-in, .js .w.is-in { animation: rise 1.1s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 110ms); }
+.js .w { display: inline-block; }
+/* "Reducir movimiento" (ajuste de macOS): sin desplazamiento ni bucles, pero SÍ un fundido suave,
+   para que la entrada siga viéndose. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .rv.is-in, .js .w.is-in { animation: fade .8s ease both; animation-delay: calc(var(--i, 0) * 60ms); }
+  .hero__bg i, .glass { animation: none !important; }
+  .hero .shot { transform: none; }
+}
+
+/* ── Ajustes tras revisión ── */
+.hero h1 { font-size: clamp(2.4rem, 1.3rem + 3.6vw, 3.9rem); }
+.hero__bg i:nth-child(1) { left: -2rem; bottom: -4rem; opacity: .6; }
+.hero__bg i:nth-child(2) { left: auto; right: 22%; bottom: -3rem; }
+@media (min-width: 64rem) {
+  .hero__in { grid-template-columns: 1fr 1.25fr; }
+  .hero--home .hero__vis { align-self: end; margin-right: -1.5rem; margin-bottom: -10rem; }
+  .hero--home { margin-bottom: 0; padding-bottom: 3rem; }
+  .after-hero { padding-top: 9rem; }
+}
+@media (min-width: 64rem) and (max-width: 80rem) { .hero--home .hero__vis { margin-right: 0; } }
+
+/* ── Hero: producto más arriba y grande ── */
+@media (min-width: 64rem) {
+  .hero__in { grid-template-columns: 1fr 1.3fr; align-items: start; }
+  .hero--home .hero__vis { align-self: start; margin-top: 1rem; margin-right: -2rem; margin-bottom: -5rem; }
+  .hero--home { padding-bottom: 5rem; }
+  .after-hero { padding-top: 6rem; }
+}
+
+/* Testimonios (marcadores) */
+.testis { display: grid; gap: 1rem; text-align: left; }
+.testi { display: flex; flex-direction: column; gap: 1.25rem; padding: 1.75rem; border-radius: 1.5rem; background: rgb(255 255 255 / .8);
+  border: 2px dashed #9fb3c1; box-shadow: var(--shadow-sm); }
+.testi__q { position: relative; padding-top: 2rem; color: var(--text-soft); font-weight: var(--weight-strong); }
+.testi__q::before { content: "“"; position: absolute; left: 0; top: -.5rem; font-family: var(--font-title); font-size: 4rem; line-height: 1; color: var(--color-orange); }
+.testi__who { display: flex; align-items: center; gap: .9rem; margin-top: auto; }
+.testi__av { flex: none; width: 3rem; height: 3rem; border-radius: 50%; background: repeating-linear-gradient(135deg, #e3ecf2 0 6px, #f1f6fa 6px 12px); border: 2px dashed #9fb3c1; }
+.testi__who span { color: var(--text-soft); }
+@media (min-width: 52rem) { .testis { grid-template-columns: repeat(3, 1fr); } }
+
+/* Hero: producto más grande, centrado con el texto */
+@media (min-width: 64rem) {
+  .hero__in { grid-template-columns: .85fr 1.5fr; align-items: center; }
+  .hero--home .hero__vis { align-self: center; margin: 0 -4rem 0 0; }
+  .hero--home { padding-bottom: 4rem; }
+  .hero .shot { transform: perspective(1800px) rotateY(-7deg) rotateX(2deg); }
+  .after-hero { padding-top: 3rem; }
+}
+@media (min-width: 64rem) and (max-width: 80rem) { .hero--home .hero__vis { margin-right: -1rem; } }
+@media (min-width: 64rem) { .hero__in { grid-template-columns: 1fr 1.4fr; } .hero h1 { font-size: clamp(2.4rem, 1rem + 3.2vw, 3.6rem); } }

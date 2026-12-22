@@ -1,0 +1,41 @@
+  <footer class="fx">
+    <div class="wrap">
+      <div class="fx__top">
+        <div class="fx__brand">
+          <a class="brand brand--vertical" href="/" style="min-height:0"><img class="brand__logo" src="{{ site.logo }}" alt="Bisnes" width="131" height="48"><span class="brand__v">hotel</span></a>
+          <p>Software de gestión para hoteles de {{ site.legalName }}, desde 2004. Reservas, housekeeping, facturación y contabilidad en un solo lugar.</p>
+          <ul class="fx__social" aria-label="Redes sociales">
+            {%- for network in site.social %}
+            <li><a href="{{ network.href or '#' }}" aria-label="{{ network.label }}"{% if not network.href %} aria-disabled="true" tabindex="-1" data-pending="enlace por definir" class="is-pending"{% else %} target="_blank" rel="noopener"{% endif %}><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="{{ network.icon }}"/></svg></a></li>
+            {%- endfor %}
+          </ul>
+        </div>
+        <nav class="fx__cols" aria-label="Pie de página">
+          {%- for group in navigation.footer %}
+          <div class="fx__col">
+            <h3>{{ group.title }}</h3>
+            <ul>
+              {%- for link in group.links %}
+              <li><a href="{{ link.href or '#' }}"{% if link.pending %} data-pending="{{ link.pending }}"{% endif %}>{{ link.label }}</a></li>
+              {%- endfor %}
+            </ul>
+          </div>
+          {%- endfor %}
+        </nav>
+      </div>
+
+      <nav class="fam" aria-label="Familia Bisnes">
+        <h3 class="fam__t">Familia Bisnes</h3>
+        <ul class="fam__list">
+          {%- for product in navigation.familia %}
+          <li><a class="fam__it{% if product.current %} is-current{% endif %}" href="{{ product.href }}"{% if product.current %} aria-current="page"{% else %} target="_blank" rel="noopener"{% endif %}{% if product.pending %} data-pending="{{ product.pending }}"{% endif %}><b>{{ product.label }}</b><span>{{ product.hint }}</span></a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+
+      <div class="fx__bar">
+        <small>© {{ site.year }} {{ site.brand }} · {{ site.legalName }}. Todos los derechos reservados.</small>
+        <a href="#top" class="fx__up" data-up>Volver arriba<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+      </div>
+    </div>
+  </footer>

@@ -1,0 +1,17 @@
+/* ═══ 3. Módulos: diagrama sobre cielo muy claro; los módulos son etiquetas que se iluminan solas (js/site.js) ═══ */
+.hub__stage { background: radial-gradient(60% 60% at 50% 45%, #fff 0%, transparent 70%), linear-gradient(180deg, var(--tint-10) 0%, var(--tint-6) 60%, #fff 100%); border: 1px solid var(--tint-15); }
+.hub__ring { border-color: var(--tint-15) !important; }
+.hub__ring--2 { border-color: var(--tint-10) !important; }
+.hub__lines stop { stop-color: var(--tint-30); }
+ul.hub__nodes { margin: 0; padding: 0; list-style: none; }
+.hnode { cursor: default; box-shadow: 0 14px 30px -20px rgb(0 80 184 / .35); }
+.hnode, .hnode[data-on] { border-color: var(--tint-15); }
+/* Íconos de vidrio (también en las tarjetas de Agencias y hoteles) */
+.hub .mx__ic:not(.mx__ic--alt), .card .card__ico { color: #fff; background: linear-gradient(160deg, var(--tint-50) 0%, var(--blue) 70%);
+  border: 1px solid rgb(255 255 255 / .55);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .7), inset 0 -8px 16px rgb(0 48 73 / .25), 0 14px 28px -12px rgb(0 80 184 / .6); }
+/* En móvil el ícono va arriba y el nombre debajo, para que «Contabilidad» y «Transportes» entren completos en dos columnas */
+@media (max-width: 40rem) {
+  .hnode { flex-direction: column; align-items: flex-start; gap: .55rem; padding: .7rem .8rem .8rem; }
+  .hnode b { min-width: 0; }
+}

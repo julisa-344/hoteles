@@ -1,0 +1,30 @@
+.fx { margin-top: clamp(1.5rem, 3vw, 2.5rem); padding: clamp(2.5rem, 6vw, 4rem) 0 1.5rem; color: #17395c; background: radial-gradient(75% 95% at 50% 100%, var(--tint-10) 0%, rgb(227 241 251 / 0) 70%); }
+.fx h3 { margin: 0 0 .75rem; font-family: "Figtree", system-ui, sans-serif; font-weight: 600; font-size: 1.05rem; color: #003049; }
+.fx ul { margin: 0; padding: 0; list-style: none; }
+.fx a { color: #17395c; text-decoration: none; }
+.fx a:hover { color: var(--color-blue); }
+.fx .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.fx__top { display: grid; gap: 2.5rem; }
+.fx__brand p { max-width: 22rem; margin: 1rem 0 0; line-height: 1.5; color: #3c5a73; }
+.fx__social { display: flex; gap: .25rem; margin-top: 1.25rem !important; }
+.fx__social a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; color: #17395c; transition: background-color .2s, color .2s; }
+.fx__social a:hover { background: rgb(0 80 184 / .08); color: var(--color-blue); }
+.fx__social a.is-pending { opacity: .55; cursor: not-allowed; }
+.fx__social .ico { width: 1.25rem; height: 1.25rem; fill: currentColor; stroke: none; }
+.fx__cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; }
+.fx__col a { display: inline-flex; align-items: center; min-height: 2.25rem; }
+.fx__ext { width: .875rem; height: .875rem; margin-left: .35rem; color: var(--color-blue); stroke-width: 2; }
+.fx__bar { display: flex; flex-direction: column; gap: 1rem; margin-top: 3rem; padding: 1.25rem 0 0; border-top: 1px solid rgb(0 48 73 / .1); }
+.fx__bar small { font-size: 1rem; color: #3c5a73; }
+.fx__up .ico { width: 1rem; height: 1rem; transition: transform .2s; }
+.fx__up:hover .ico { transform: translateY(-2px); }
+@media (min-width: 52rem) {
+  .fx__cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .fx__bar { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+}
+@media (min-width: 68rem) {
+  .fx__top { grid-template-columns: minmax(0, .8fr) minmax(0, 3.4fr); gap: 3rem; }
+  .fx__cols { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) { .fx__up .ico, .fx__social a { transition: none; } }
+.fx__up { display: inline-flex; align-items: center; gap: .35rem; min-height: 2.25rem; }

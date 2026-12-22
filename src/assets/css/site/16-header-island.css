@@ -1,0 +1,58 @@
+@media (max-width: 67.99rem) { .hd__pop { display: none; } }
+@media (min-width: 68rem) {
+  .hd, .home .hd { padding: .5rem var(--hd-x) 0; }
+  .hd.hd .hd__in.hd__in { position: relative; isolation: isolate; width: 100%; max-width: 96rem; margin-inline: auto; min-height: 3.75rem; gap: 1.25rem; padding: .5rem .625rem .5rem 1.5rem; border: 0; border-radius: 1rem; background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; animation-name: hdInSoft; animation-fill-mode: backwards; }
+  .hd .hd__in::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; background: rgb(255 255 255 / .55); border: 1px solid rgb(0 48 73 / .08); -webkit-backdrop-filter: blur(20px) saturate(170%); backdrop-filter: blur(20px) saturate(170%); box-shadow: 0 1px 0 rgb(255 255 255 / .6) inset; transition: background .3s, box-shadow .3s, border-color .3s; }
+  .hd-scrolled .hd .hd__in::before { background: rgb(255 255 255 / .78); border-color: rgb(0 48 73 / .1); box-shadow: 0 14px 34px -22px rgb(0 48 73 / .5), 0 1px 0 rgb(255 255 255 / .7) inset; }
+  .hd .brand, .hd .nav, .hd .login { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; border: 0; box-shadow: none; padding: 0; }
+  .hd .brand { min-height: 0; }
+  .hd .brand__logo { height: 2rem; filter: none; }
+  .hd .nav { flex: 1; justify-content: center; align-items: center; gap: .5rem; margin-inline: 0; }
+  .hd .dd { position: relative; display: flex; align-items: center; }
+  .hd .nav > a, .hd .dd__btn { min-height: 2.75rem; padding: 0 1.125rem; border-radius: .75rem; background: transparent; font-weight: 500; transition: background .2s, color .2s; }
+  .hd .nav > a:hover, .hd .dd__btn:hover, .hd .dd__btn[aria-expanded="true"] { background: rgb(0 80 184 / .07); color: var(--color-blue); }
+  .hd .nav > a[aria-current], .hd .dd__btn.is-current { background: transparent; color: var(--color-blue); font-weight: 600; }
+  .hd .hd__act { gap: .75rem; margin-left: 0; }
+  .hd .login { min-height: 2.75rem; padding: 0 1rem; border-radius: .75rem; }
+  .hd .login:hover { background: rgb(0 80 184 / .07); }
+  .hd .hd__act > .btn { min-height: 2.75rem; border-radius: .875rem; }
+  .hd .dd__panel { left: 0; right: auto; top: calc(100% + 1.25rem); width: max-content; max-width: calc(100vw - 2rem); padding: 1rem; border-radius: 1.25rem; background: transparent; border: 0; box-shadow: none; z-index: 2; }
+  .hd .dd__panel[hidden] { display: block !important; visibility: hidden; pointer-events: none; transition: visibility 0s .3s; }
+  .hd .dd__panel:not([hidden]) { visibility: visible; pointer-events: auto; transition: visibility 0s; }
+  .hd .dd__panel::before { content: ""; position: absolute; left: 0; right: 0; top: -1.5rem; height: 1.5rem; }
+  .hd .dd__panel > * { opacity: 0; translate: var(--tx, 0) 0; transition: opacity .14s ease, translate .14s ease; }
+  .hd .dd__panel:not([hidden]) > * { opacity: 1; translate: 0 0; transition: opacity .3s ease .26s, translate .45s var(--ease-out) .26s; }
+  .hd .dd__panel[data-side="left"] { --tx: -1rem; }
+  .hd .dd__panel[data-side="right"] { --tx: 1rem; }
+  .hd .hd__pop { position: absolute; z-index: 1; left: 0; top: 0; width: 0; height: 0; border-radius: 1.25rem; background: rgb(255 255 255 / .94); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%); border: 1px solid rgb(0 48 73 / .1); box-shadow: 0 24px 60px -24px rgb(0 48 73 / .4), 0 2px 6px rgb(0 48 73 / .05); opacity: 0; pointer-events: none; transform-origin: top center; transition: left .45s cubic-bezier(.65, 0, .35, 1), top .45s cubic-bezier(.65, 0, .35, 1), width .45s cubic-bezier(.65, 0, .35, 1), height .45s cubic-bezier(.65, 0, .35, 1), opacity .22s ease; }
+  .hd .hd__pop.is-open { opacity: 1; }
+  .hd .hd__pop.no-tr { transition: opacity .22s ease; }
+  .hd { overflow-x: clip; }
+  #dd-soluciones { width: 68rem; left: -13rem; }
+  #dd-producto { width: 66rem; left: -8rem; padding: 1.5rem; }
+  #dd-recursos { width: 30rem; left: auto; right: -3rem; }
+  #dd-recursos .dd__grid { grid-template-columns: minmax(0, 1fr); gap: .125rem; }
+  #dd-recursos .dd__it, #dd-producto .dd__it { background: transparent; }
+  #dd-recursos .dd__it:hover, #dd-producto .dd__it:hover { background: var(--tint-6); transform: none; }
+  .hd .dd__it { border: 0; border-radius: .75rem; transition: background .2s; }
+  .hd .dd__t { text-transform: uppercase; letter-spacing: .06em; font-size: .8125rem; }
+  .hd .dd__foot { padding: 0 .75rem; }
+  .hd .dd__split { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 1rem; align-items: stretch; }
+  .hd .dd__list { display: flex; flex-direction: column; gap: .25rem; }
+  .hd .dd__row { display: flex; flex-direction: column; padding: .75rem 1rem; border-radius: .875rem; color: var(--text); text-decoration: none; transition: background .2s; }
+  .hd .dd__row b { font-weight: 600; font-size: 1rem; }
+  .hd .dd__row span:not(.sr-only) { color: var(--text-soft); }
+  .hd .dd__row:hover, .hd .dd__row:focus-visible, .hd .dd__split:not(:has(.dd__row:is(:hover, :focus-visible))) .dd__row:first-child { background: var(--tint-6); }
+  .hd .dd__pv::after { content: ""; position: absolute; inset: 0; background: rgb(0 80 184 / .08); }
+  .hd .dd__stage { position: relative; min-height: 0; border-radius: .875rem; overflow: hidden; background: var(--tint-6); }
+  .hd .dd__pv { position: absolute; inset: 0; opacity: 0; translate: 1.5rem 0; transition: opacity .35s ease, translate .6s var(--ease-out); }
+  .hd .dd__pv img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+  .hd .dd__split:not(:has(.dd__row:is(:hover, :focus-visible))) .dd__pv:nth-child(1),
+  .hd .dd__split:has(.dd__row:nth-child(1):is(:hover, :focus-visible)) .dd__pv:nth-child(1),
+  .hd .dd__split:has(.dd__row:nth-child(2):is(:hover, :focus-visible)) .dd__pv:nth-child(2),
+  .hd .dd__split:has(.dd__row:nth-child(3):is(:hover, :focus-visible)) .dd__pv:nth-child(3),
+  .hd .dd__split:has(.dd__row:nth-child(4):is(:hover, :focus-visible)) .dd__pv:nth-child(4) { opacity: 1; translate: 0 0; }
+}
+@keyframes hdInSoft { from { opacity: 0; transform: translateY(-.5rem); } to { opacity: 1; transform: none; } }
+@keyframes ddIn { from { opacity: 0; transform: translateY(-.375rem) scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .hd .hd__pop, .hd .dd__panel > *, .hd .dd__pv { transition: none !important; } }

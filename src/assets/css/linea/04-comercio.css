@@ -1,0 +1,6 @@
+/* ═══ 4. Encabezado de sección con titular a la izquierda y texto a la derecha (Inicio y Ventas) ═══ */
+.com2__head { display: grid; gap: 1.25rem 3rem; align-items: end; margin-bottom: clamp(2rem, 5vw, 3.5rem); }
+.com2__lead { max-width: 34rem; margin: 0; font-size: 1.15rem; line-height: 1.6; color: var(--text-soft); }
+.com2__lead b { font-weight: 600; color: var(--blue); }
+@media (min-width: 52rem) { .com2__head { grid-template-columns: 1.2fr 1fr; } }
+.rubro__go { display: inline-flex; margin-top: 1rem; }

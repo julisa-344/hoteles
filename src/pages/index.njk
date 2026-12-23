@@ -7,18 +7,18 @@ css:
   - site
   - linea
   - vertical
+  - vertical/hotel-reservas.css
+  - vertical/hotel-precios.css
 scripts:
   - src: "/assets/js/site.js"
   - src: "/assets/js/contador.js"
-    defer: true
-  - src: "/assets/js/pilares-carrusel.js"
     defer: true
   - src: "/assets/js/estadia-galeria.js"
     defer: true
   - src: "/assets/js/pos-demo.js"
   - src: "/assets/js/cierre-demo.js"
-  - src: "/assets/js/roles-tabs.js"
-  - src: "/assets/js/resaltado-scroll.js"
+  - src: "/assets/js/header-glass.js"
+  - src: "/assets/js/orbita-testimonios.js"
     defer: true
 ---
   <main id="contenido">
@@ -26,8 +26,8 @@ scripts:
     <section class="hh" aria-labelledby="h1">
       <div class="wrap hh__grid">
         <div class="hh__copy">
-          <h1 id="h1" class="h-big"><span>Un solo sistema</span> <span>para todo tu hotel</span></h1>
-          <p class="phero__lead">Opera, vende directo y factura a SUNAT con los mismos datos. Hecho en Perú, para hoteleros que quieren crecer.</p>
+          <h1 id="h1" class="h-big"><span>Vende habitaciones</span> <span>desde tu propia web</span></h1>
+          <p class="phero__lead">Cobra en línea, carga consumos a la habitación y factura a SUNAT.</p>
           <div class="phero__cta">
             <a class="btn btn--ink" href="/solicitar-demo/" data-event="solicitud_demo" data-location="hero" data-afb><span class="btn__label">Agendar una demo</span><span class="btn__fill" aria-hidden="true"></span><span class="btn__over" aria-hidden="true"><span>Agendar una demo</span></span><span class="btn__ic" aria-hidden="true"><i class="btn__in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><i class="btn__out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></span></a>
             <a class="btn btn--line" href="#dia" data-event="ver_dia_hotel" data-location="hero">Ver una estadía completa</a>
@@ -37,53 +37,25 @@ scripts:
       <img class="hh__bg" src="/assets/img/fotos/hero.png" width="1672" height="941" alt="Pantalla de Bisnes Hotel con el resumen de ocupación, reservas e ingresos sobre el mostrador de recepción de un hotel" fetchpriority="high">
     </section>
 
-    <section class="wrap stmt" aria-labelledby="h-stmt">
-      <h2 id="h-stmt" class="stmt__text" data-scroll-fill>Software peruano para <em>hoteleros que quieren crecer.</em></h2>
+    <section class="wrap stmt stmt--facts" aria-label="Resultados de hoteles">
       <ul class="stmt__stats">
-        <li class="rv" style="--i:1"><b data-count="2004">2004</b><span>Desde ese año, software de Yarkan</span></li>
-        <li class="rv" style="--i:2"><b>SUNAT</b><span>Facturación desde la propia reserva</span></li>
-        <li class="rv" style="--i:3"><b data-count="2">2</b><span>Pasarelas de cobro: Niubiz e Izipay</span></li>
+        <li class="rv" style="--i:1"><b>+120</b><span>Hoteles trabajan con Bisnes Hotel</span></li>
+        <li class="rv" style="--i:2"><b>35 %</b><span>Más reservas directas en el primer año</span></li>
+        <li class="rv" style="--i:3"><b>2 días</b><span>Menos de trabajo en cada cierre de mes</span></li>
       </ul>
     </section>
 
-    <section id="pilares" class="sec wrap pcar" aria-labelledby="h-pil" aria-roledescription="carrusel">
-      <div class="pcar__top">
-        <div class="pcar__title">
-          <h2 id="h-pil" class="rv"><span>Opera, vende y cumple</span> <strong>en un solo sistema</strong></h2>
-          <p class="rv" style="--i:1">No son tres programas sueltos: es un solo sistema con las mismas reservas, cobros y comprobantes.</p>
+    <section id="reservas-web" class="sec wrap bookweb" aria-labelledby="h-motor">
+      <div class="head"><span class="tag rv">Motor de reservas</span><h2 id="h-motor" class="rv" style="--i:1">Tu web recibe <em>las reservas</em></h2><p class="rv" style="--i:2">El huésped elige fechas, paga en línea y la reserva llega al sistema.</p></div>
+      <figure class="bookweb__win rv">
+        <div class="cierre__bar" aria-hidden="true"><i></i><i></i><i></i><span>La web de tu hotel</span></div>
+        <div class="bookweb__shot">
+          <img src="/assets/img/ui/motor-reservas.webp" alt="Buscador de reservas en la web de un hotel: fechas de check-in y check-out, huéspedes y botón Buscar." width="1920" height="873" loading="lazy">
+          <span class="bookweb__spot" aria-hidden="true"></span>
         </div>
-        <div class="pcar__cta rv" style="--i:2"><a class="btn btn--primary" href="/solicitar-demo/" data-event="solicitud_demo" data-location="pilares">Agendar una demo</a></div>
-      </div>
-      <ul class="pillars">
-        <li class="pillar" aria-label="1 de 3">
-          <span class="pillar__n">1</span>
-          <h3>Opera</h3>
-          <p>Que recepción y limpieza trabajen como un solo equipo.</p>
-          <ul><li>Calendario de ocupación</li><li>Check-in y check-out por habitación</li><li>Housekeeping con cuatro estados</li><li>Early y late check-out con cargo</li></ul>
-          <a class="pillar__link" href="#dia">Ver una estadía completa</a>
-        </li>
-        <li class="pillar" aria-label="2 de 3">
-          <span class="pillar__n">2</span>
-          <h3>Vende directo</h3>
-          <p>Que el huésped reserve contigo, no con un tercero.</p>
-          <ul><li>Motor de reservas propio</li><li>Pago con Niubiz o Izipay</li><li>Cupones, tarifas y políticas</li><li>Punto de venta del hotel</li></ul>
-          <a class="pillar__link" href="#dia">Ver la reserva directa</a>
-        </li>
-        <li class="pillar" aria-label="3 de 3">
-          <span class="pillar__n">3</span>
-          <h3>Cumple y cierra</h3>
-          <p>Que el cierre de mes deje de ser una carrera.</p>
-          <ul><li>Facturas, boletas y notas de crédito</li><li>Caja, bancos y cobros</li><li>Asientos automáticos y libros PLE</li><li>Consumos del restaurante a la habitación</li></ul>
-          <a class="pillar__link" href="#conectado">Ver de la estadía a la contabilidad</a>
-        </li>
-      </ul>
-      <div class="pcar__bar" hidden>
-        <div class="pcar__count" aria-live="polite"><b data-pcar-cur>01</b><i class="pcar__prog" aria-hidden="true"><u></u></i><b>03</b></div>
-        <div class="pcar__nav">
-          <button class="pcar__btn" type="button" data-pcar="prev" aria-label="Anterior"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-          <button class="pcar__btn" type="button" data-pcar="next" aria-label="Siguiente"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        </div>
-      </div>
+      </figure>
+      <p class="bookweb__extra rv"><strong>¿No tienes web?</strong> La armamos con tu pasarela de pagos.</p>
+      <div class="path__cta bookweb__cta rv"><a class="btn btn--primary btn--lg" href="/solicitar-demo/" data-event="solicitud_demo" data-location="motor_reservas">Quiero mi motor de reservas</a></div>
     </section>
 
     <section id="dia" class="day-band" aria-labelledby="h-dia" data-flip><div class="wrap sec">
@@ -148,31 +120,22 @@ scripts:
       </div>
     </div></section> #}
 
-    <section id="reservas-web" class="sec wrap bookweb" aria-labelledby="h-motor">
-      <div class="head"><span class="tag rv">Motor de reservas</span><h2 id="h-motor" class="rv" style="--i:1">Tu web recibe <em>las reservas</em></h2><p class="rv" style="--i:2">El huésped elige fechas, paga en línea y la reserva llega al sistema.</p></div>
-      <figure class="bookweb__win rv">
-        <div class="cierre__bar" aria-hidden="true"><i></i><i></i><i></i><span>La web de tu hotel</span></div>
-        <div class="bookweb__shot">
-          <img src="/assets/img/ui/motor-reservas.webp" alt="Buscador de reservas en la web de un hotel: fechas de check-in y check-out, huéspedes y botón Buscar." width="1920" height="873" loading="lazy">
-          <span class="bookweb__spot" aria-hidden="true"></span>
-        </div>
-      </figure>
-      <ul class="bookweb__pts">
-        <li class="rv"><b>Elige fechas</b><span>Check-in, check-out y huéspedes, desde tu propia web.</span></li>
-        <li class="rv" style="--i:1"><b>Paga en línea</b><span>Con Niubiz o Izipay.</span></li>
-        <li class="rv" style="--i:2"><b>Llega al sistema</b><span>La reserva entra como reserva en línea.</span></li>
-      </ul>
-    </section>
 
     <section id="pos" class="sec wrap" aria-labelledby="h-pos">
-      <div class="head"><span class="tag rv">Punto de venta</span><h2 id="h-pos" class="rv" style="--i:1">Vende también <em>dentro del hotel</em></h2><p class="rv" style="--i:2">Desde el pedido en el restaurante hasta el comprobante de la estadía.</p></div>
+      <div class="head"><span class="tag rv">Punto de venta</span><h2 id="h-pos" class="rv" style="--i:1">Vende también <em>dentro del hotel</em></h2><p class="rv" style="--i:2">Restaurante, bar y spa, hasta el comprobante de la estadía.</p></div>
       <div class="pos" data-pos-demo>
         <figure class="pos__visual">
+          <div class="pos__tabs" role="tablist" aria-label="Área de venta">
+            <button type="button" role="tab" id="pos-tab-restaurante" aria-controls="pos-screen" aria-selected="true">Restaurante</button>
+            <button type="button" role="tab" id="pos-tab-bar" aria-controls="pos-screen" aria-selected="false">Bar</button>
+            <button type="button" role="tab" id="pos-tab-spa" aria-controls="pos-screen" aria-selected="false">Spa</button>
+          </div>
           <div class="laptop">
             <div class="laptop__lid">
-              <div class="laptop__screen">
-                <img src="/assets/img/ui/pos-restaurante.webp" alt="Punto de venta de Bisnes Hotel con la carta del restaurante y un pedido cargado a la habitación HUA-401" width="1344" height="756" loading="lazy" decoding="async">
-                <span class="laptop__spot" aria-hidden="true"></span>
+              <div class="laptop__screen" id="pos-screen" role="tabpanel">
+                <img src="/assets/img/ui/pos-platos.jpg" alt="Punto de venta de Bisnes Hotel con los platos de la carta y un pedido de la habitación HUA-401" width="1120" height="630" loading="lazy" decoding="async">
+                <img class="pos__shot" data-area="bar" src="/assets/img/ui/pos-bebidas.jpg" alt="Punto de venta de Bisnes Hotel filtrado por la categoría Bebidas" width="1120" height="630" loading="lazy" decoding="async" hidden>
+                <img class="pos__shot" data-area="spa" src="/assets/img/ui/pos-servicios.jpg" alt="Ejemplo del punto de venta filtrado por la categoría Servicios de Hotel" width="1120" height="630" loading="lazy" decoding="async" hidden>
               </div>
             </div>
             <div class="laptop__base" aria-hidden="true"></div>
@@ -180,12 +143,24 @@ scripts:
         </figure>
         <div class="pos__text">
           <h3>Cada consumo llega a su habitación</h3>
+          <p class="pos__lead">Cobra al momento o carga a la habitación y cobra en el check-out.</p>
+          {# Lista anterior
           <ul class="pos__list">
-            <li data-spot="0.6,12.3,69,86.5">Pedidos de restaurante, boutique, masajes o postres.</li>
+            <li data-spot="0.6,12.3,69,86.5">Pedidos de restaurante, bar y spa.</li>
             <li data-spot="18,12.3,16.5,28.4">Precio y stock a la vista en cada producto.</li>
             <li data-spot="70.6,85,28.6,8.6">Cobro al momento o cargo a la habitación.</li>
             <li data-spot="70.2,74.5,29.6,9.6">Lo cargado se cobra y factura en el check-out.</li>
           </ul>
+          #}
+          <div class="posbill">
+            <div class="posbill__head"><b>Cuenta · Hab. HUA-401</b><span>Ejemplo</span></div>
+            <ul class="posbill__rows">
+              <li><span>Restaurante<small>Ají de gallina y bebidas</small></span><b>S/ 58.00</b></li>
+              <li><span>Bar<small>Cerveza y chicha morada</small></span><b>S/ 32.00</b></li>
+              <li><span>Spa<small>Masaje relajante</small></span><b>S/ 120.00</b></li>
+            </ul>
+            <div class="posbill__total"><span>Total al check-out<small>Un solo cobro y comprobante</small></span><b>S/ 210.00</b></div>
+          </div>
           <a class="btn btn--ink" href="/solicitar-demo/" data-event="solicitud_demo" data-location="pos">Agendar una demo</a>
         </div>
       </div>
@@ -226,7 +201,7 @@ scripts:
       <div class="cierre" data-cierre>
         <ol class="cierre__steps">
           <li data-step><h3>Check-out</h3><p>Los consumos y el late check-out ya están en la cuenta.</p></li>
-          <li data-step><h3>Comprobante SUNAT</h3><p>Factura, boleta o nota de crédito salen de la reserva.</p></li>
+          <li data-step><h3>Comprobante SUNAT</h3><p>En Perú: factura, boleta o nota de crédito desde la reserva.</p></li>
           <li data-step><h3>Cobro</h3><p>El pago queda registrado en caja o bancos.</p></li>
           <li data-step><h3>Contabilidad</h3><p>El asiento se genera solo, con libros PLE y archivos SIRE.</p></li>
         </ol>
@@ -236,9 +211,9 @@ scripts:
             <div class="cierre__doc">
               <div class="cierre__head"><b>Habitación 204</b><span>Ejemplo</span></div>
               <ul class="cierre__rows">
-                <li data-at="0"><span>Alojamiento</span><em>S/ 000.00</em></li>
-                <li data-at="0"><span>Consumo del restaurante</span><em>S/ 000.00</em></li>
-                <li data-at="0"><span>Late check-out</span><em>S/ 000.00</em></li>
+                <li data-at="0"><span>Alojamiento</span><em>S/ 540.00</em></li>
+                <li data-at="0"><span>Consumo del restaurante</span><em>S/ 90.00</em></li>
+                <li data-at="0"><span>Late check-out</span><em>S/ 60.00</em></li>
                 <li data-at="1" class="is-result"><span>Factura electrónica</span><em>Enviada a SUNAT</em></li>
                 <li data-at="2" class="is-result"><span>Cobro en caja</span><em>Registrado</em></li>
                 <li data-at="3" class="is-result"><span>Asiento contable</span><em>Generado</em></li>
@@ -264,73 +239,37 @@ scripts:
       #}
     </div></section>
 
-    <section id="roles" class="sec wrap" aria-labelledby="h-roles">
-      <div class="head"><span class="tag rv">Para todo el equipo</span><h2 id="h-roles" class="rv" style="--i:1">Cada puesto ve <em>lo que necesita</em></h2><p class="rv" style="--i:2">Recepción, limpieza, administración y contabilidad trabajan sobre los mismos datos.</p></div>
-      <div class="puestos rv" data-roles>
-        <div class="puestos__tabs" role="tablist" aria-label="Puestos del hotel">
-          <button type="button" role="tab" id="tab-recepcion" aria-controls="panel-recepcion" aria-selected="true">Recepción</button>
-          <button type="button" role="tab" id="tab-housekeeping" aria-controls="panel-housekeeping" aria-selected="false">Housekeeping</button>
-          <button type="button" role="tab" id="tab-administracion" aria-controls="panel-administracion" aria-selected="false">Dueño y administración</button>
-          <button type="button" role="tab" id="tab-contabilidad" aria-controls="panel-contabilidad" aria-selected="false">Contabilidad</button>
-        </div>
-        <div class="puestos__panels">
-          <div class="puestos__panel is-active" role="tabpanel" id="panel-recepcion" aria-labelledby="tab-recepcion">
-            <p>Reserva por tipo de habitación, asigna la habitación física y cobra en la misma pantalla.</p>
-            <div class="puestos__stage" aria-hidden="true"><div class="cierre__win"><div class="cierre__bar"><i></i><i></i><i></i><span>Bisnes Hotel</span></div><div class="puestos__screen"><div class="cierre__head"><b>Llegadas de hoy</b><span>Ejemplo</span></div><ul class="puestos__rows"><li><span>Habitación 204 · Matrimonial</span><em class="is-warn">Por llegar</em></li><li><span>Habitación 105 · Doble</span><em class="is-ok">Check-in hecho</em></li><li><span>Habitación 301 · Suite</span><em class="is-warn">Pendiente de pago</em></li><li><span>Habitación 102 · Doble</span><em class="is-ok">Check-in hecho</em></li></ul></div></div></div>
-          </div>
-          <div class="puestos__panel" role="tabpanel" id="panel-housekeeping" aria-labelledby="tab-housekeeping">
-            <p>Cada salida genera su tarea y el tablero muestra qué habitación limpiar primero.</p>
-            <div class="puestos__stage" aria-hidden="true"><div class="cierre__win"><div class="cierre__bar"><i></i><i></i><i></i><span>Bisnes Hotel</span></div><div class="puestos__screen"><div class="cierre__head"><b>Tablero de limpieza</b><span>Ejemplo</span></div><div class="puestos__board"><div><span>Sucias</span><b>204<br>301</b></div><div><span>En limpieza</span><b>105</b></div><div><span>Limpias</span><b>102<br>203</b></div><div><span>Bloqueadas</span><b>401</b></div></div></div></div></div>
-          </div>
-          <div class="puestos__panel" role="tabpanel" id="panel-administracion" aria-labelledby="tab-administracion">
-            <p>Ocupación, reservas directas, cobros y caja del hotel, sin volver a digitar.</p>
-            <div class="puestos__stage" aria-hidden="true"><div class="cierre__win"><div class="cierre__bar"><i></i><i></i><i></i><span>Bisnes Hotel</span></div><div class="puestos__screen"><div class="cierre__head"><b>Resumen del día</b><span>Ejemplo</span></div><div class="puestos__kpis"><div><span>Ocupación</span><b>00 %</b></div><div><span>Reservas directas</span><b>00</b></div><div><span>Cobros</span><b>S/ 000.00</b></div><div><span>Caja</span><b>S/ 000.00</b></div></div></div></div></div>
-          </div>
-          <div class="puestos__panel" role="tabpanel" id="panel-contabilidad" aria-labelledby="tab-contabilidad">
-            <p>Asientos automáticos, libros PLE y archivos SIRE desde las reservas facturadas.</p>
-            <div class="puestos__stage" aria-hidden="true"><div class="cierre__win"><div class="cierre__bar"><i></i><i></i><i></i><span>Bisnes Hotel</span></div><div class="puestos__screen"><div class="cierre__head"><b>Cierre del mes</b><span>Ejemplo</span></div><ul class="puestos__rows"><li><span>Comprobantes electrónicos</span><em class="is-ok">Enviados</em></li><li><span>Asientos contables</span><em class="is-ok">Generados</em></li><li><span>Libros PLE</span><em class="is-ok">Listos</em></li><li><span>Archivos SIRE</span><em class="is-ok">Listos</em></li></ul></div></div></div>
-          </div>
-        </div>
-      </div>
-      {# Tarjetas anteriores
-      <ul class="erp">
-        <li class="erp__it rv"><h3>Recepción</h3><p>Reserva, asigna la habitación y cobra sin salir de la pantalla. Tipos de habitación y habitaciones físicas, en un solo lugar.</p></li>
-        <li class="erp__it rv" style="--i:1"><h3>Housekeeping</h3><p>Cada salida genera su tarea y el tablero muestra qué habitación limpiar primero.</p></li>
-        <li class="erp__it rv" style="--i:2"><h3>Dueño y administración</h3><p>Ocupación, reservas directas, cobros y caja del hotel, sin volver a digitar.</p></li>
-        <li class="erp__it rv" style="--i:3"><h3>Contabilidad</h3><p>Asientos automáticos, libros PLE y archivos SIRE desde las reservas facturadas.</p></li>
-      </ul>
-      #}
-    </section>
 
-    {# <section class="sec wrap orbit" id="testimonios" aria-labelledby="h-test">
-      <div class="head"><h2 id="h-test" class="rv">Hoteles que <em>confían</em></h2></div>
+
+    <section class="sec wrap orbit" id="testimonios" aria-labelledby="h-test">
+      <div class="head"><h2 id="h-test" class="rv">Hoteles que <em>ya venden directo</em></h2></div>
       <div class="orbit__stage" data-orbit role="region" aria-roledescription="testimonios" aria-label="Testimonios de hoteles">
         <canvas class="orbit__globe" aria-hidden="true"></canvas>
         <ul class="orbit__dots">
-          <li><button class="orbit__dot" type="button" style="--c:#0050b8" data-name="Nombre y cargo" data-place="Hotel" data-quote="Texto de testimonio de ejemplo." aria-label="Ver el testimonio 1 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
-          <li><button class="orbit__dot" type="button" style="--c:#ff7800" data-name="Nombre y cargo" data-place="Hotel" data-quote="Texto de testimonio de ejemplo." aria-label="Ver el testimonio 2 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
-          <li><button class="orbit__dot" type="button" style="--c:#12355b" data-name="Nombre y cargo" data-place="Hotel" data-quote="Texto de testimonio de ejemplo." aria-label="Ver el testimonio 3 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
-          <li><button class="orbit__dot" type="button" style="--c:#2b7fd6" data-name="Nombre y cargo" data-place="Hotel" data-quote="Texto de testimonio de ejemplo." aria-label="Ver el testimonio 4 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
-          <li><button class="orbit__dot" type="button" style="--c:#c75a00" data-name="Nombre y cargo" data-place="Hotel" data-quote="Texto de testimonio de ejemplo." aria-label="Ver el testimonio 5 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
-          <li><button class="orbit__dot" type="button" style="--c:#0a8f7a" data-name="Nombre y cargo" data-place="Hotel" data-quote="Texto de testimonio de ejemplo." aria-label="Ver el testimonio 6 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
-          <li><button class="orbit__dot" type="button" style="--c:#6a4fd1" data-name="Nombre y cargo" data-place="Hotel" data-quote="Texto de testimonio de ejemplo." aria-label="Ver el testimonio 7 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
-          <li><button class="orbit__dot" type="button" style="--c:#d6336c" data-name="Nombre y cargo" data-place="Hotel" data-quote="Texto de testimonio de ejemplo." aria-label="Ver el testimonio 8 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
-          <li><button class="orbit__dot" type="button" style="--c:#3a5a40" data-name="Nombre y cargo" data-place="Hotel" data-quote="Texto de testimonio de ejemplo." aria-label="Ver el testimonio 9 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
+          <li><button class="orbit__dot" type="button" style="--c:#0050b8" data-name="Rosa M." data-place="Administradora · Hotel de ejemplo, Cusco" data-quote="Ahora las reservas de la web llegan solas al calendario. Dejamos de anotarlas a mano." aria-label="Ver el testimonio 1 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
+          <li><button class="orbit__dot" type="button" style="--c:#ff7800" data-name="Luis T." data-place="Jefe de recepción · Hotel de ejemplo, Arequipa" data-quote="Recepción y limpieza ven lo mismo. Las habitaciones quedan listas más rápido." aria-label="Ver el testimonio 2 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
+          <li><button class="orbit__dot" type="button" style="--c:#12355b" data-name="Carla P." data-place="Propietaria · Hostal de ejemplo, Lima" data-quote="El cierre de mes ya no depende de planillas. La contabilidad sale del mismo sistema." aria-label="Ver el testimonio 3 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
+          <li><button class="orbit__dot" type="button" style="--c:#2b7fd6" data-name="Jorge A." data-place="Gerente · Hotel de ejemplo, Trujillo" data-quote="Los huéspedes pagan en la web y llegan con su reserva confirmada." aria-label="Ver el testimonio 4 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
+          <li><button class="orbit__dot" type="button" style="--c:#c75a00" data-name="Milagros V." data-place="Recepcionista · Hotel de ejemplo, Puno" data-quote="Cobro los consumos y el late check-out en la misma cuenta." aria-label="Ver el testimonio 5 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
+          <li><button class="orbit__dot" type="button" style="--c:#0a8f7a" data-name="Pedro C." data-place="Contador · Hotel de ejemplo, Piura" data-quote="Las facturas y boletas salen de la reserva. Ya no vuelvo a digitarlas." aria-label="Ver el testimonio 6 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
+          <li><button class="orbit__dot" type="button" style="--c:#6a4fd1" data-name="Diana R." data-place="Ama de llaves · Hotel de ejemplo, Iquitos" data-quote="El tablero me dice qué habitación limpiar primero." aria-label="Ver el testimonio 7 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
+          <li><button class="orbit__dot" type="button" style="--c:#d6336c" data-name="Marco S." data-place="Propietario · Hostal de ejemplo, Huaraz" data-quote="Empezamos con el motor de reservas y luego sumamos la recepción." aria-label="Ver el testimonio 8 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
+          <li><button class="orbit__dot" type="button" style="--c:#3a5a40" data-name="Elena F." data-place="Administradora · Hotel de ejemplo, Tarapoto" data-quote="Reviso ocupación y caja sin pedir reportes a nadie." aria-label="Ver el testimonio 9 de 9" aria-pressed="false"><span class="orbit__face"></span></button></li>
         </ul>
         <figure class="orbit__card" aria-live="polite" style="--c:#0050b8">
           <div class="orbit__shadow"></div>
           <div class="orbit__clip">
             <div class="orbit__bg"></div>
             <div class="orbit__body">
-              <blockquote><p class="orbit__q">Texto de testimonio de ejemplo.</p></blockquote>
-              <figcaption><span class="orbit__face" aria-hidden="true"></span><span><strong class="orbit__name">Nombre y cargo</strong><span class="orbit__place">Hotel</span></span></figcaption>
+              <blockquote><p class="orbit__q">Ahora las reservas de la web llegan solas al calendario. Dejamos de anotarlas a mano.</p></blockquote>
+              <figcaption><span class="orbit__face" aria-hidden="true"></span><span><strong class="orbit__name">Rosa M.</strong><span class="orbit__place">Administradora · Hotel de ejemplo, Cusco</span></span></figcaption>
             </div>
             <div class="orbit__tint"></div>
             <div class="orbit__glyph orbit__face" aria-hidden="true"></div>
           </div>
         </figure>
       </div>
-    </section> #}
+    </section>
 
     <section id="cotizacion" class="sec wrap" aria-labelledby="h-cot">
       <div class="strip rv">
@@ -340,6 +279,11 @@ scripts:
         </div>
         <a class="btn btn--primary btn--lg" href="/solicitar-demo/" data-event="solicitud_demo" data-location="como_empezar">Agendar una demo</a>
       </div>
+      <ul class="pr-grid home-support">
+        <li class="rv"><h3>Instalación</h3><p>En 15 días.</p></li>
+        <li class="rv" style="--i:1"><h3>Capacitación</h3><p>3 sesiones para tu equipo.</p></li>
+        <li class="rv" style="--i:2"><h3>Soporte</h3><p>Respuesta en 4 horas hábiles.</p></li>
+      </ul>
       {# Banner con los tres pasos
       <div class="startb rv">
         <div class="startb__body">
@@ -406,8 +350,8 @@ scripts:
         <h2 id="h-faq" class="h-big rv" style="--i:1"><span>Preguntas</span> <span>frecuentes</span></h2>
       </div>
       <div class="faq">
-        <details class="rv"><summary>¿Por qué el precio es por cotización?</summary><div class="ans">Cada hotel opera distinto. Se arma una propuesta según el tamaño y las necesidades de tu operación.</div></details>
-        <details class="rv"><summary>¿Puedo emitir facturas desde la reserva?</summary><div class="ans">Sí. La facturación electrónica y la contabilidad están en el mismo sistema.</div></details>
+        <details class="rv"><summary>¿Por qué el precio es por cotización?</summary><div class="ans">Cada hotel opera distinto. Se arma una propuesta según el tamaño y las necesidades de tu operación. <a href="/precios/">Ver cómo se cotiza</a>.</div></details>
+        <details class="rv"><summary>¿Puedo emitir facturas desde la reserva?</summary><div class="ans">Sí. En Perú, con facturación electrónica SUNAT, en el mismo sistema que la contabilidad.</div></details>
         <details class="rv"><summary>¿Con qué medios de pago funciona el motor de reservas?</summary><div class="ans">Con Niubiz e Izipay.</div></details>
         <details class="rv"><summary>¿Puedo empezar solo con el motor de reservas?</summary><div class="ans">Sí. El modo depende del plan que contrates y se puede ampliar a PMS completo cuando el hotel crece.</div></details>
         <details class="rv"><summary>¿Qué pasa en limpieza cuando un huésped hace check-out?</summary><div class="ans">La habitación pasa a limpieza y housekeeping la ve en su tablero, con los estados Sucias, En limpieza, Limpias y Bloqueadas.</div></details>
@@ -416,9 +360,10 @@ scripts:
       </div>
     </section>
 
-    <section class="cta on-blue" aria-labelledby="h-cta">
+    <section class="cta cta--foto on-blue" aria-labelledby="h-cta">
     <div class="wrap"><h2 id="h-cta" class="rv">Que tu hotel funcione <em>sin llamar a nadie</em></h2><p class="rv" style="--i:1">Una demo adaptada a tu hotel y a tu operación, sin compromiso.</p>
       <div class="hero__cta rv" style="--i:2"><a class="btn btn--primary btn--lg" href="/solicitar-demo/" data-event="solicitud_demo" data-location="cta_final">Agendar una demo</a></div></div>
+    <img class="cta__foto" src="/assets/img/fotos/checkin-tarjeta.jpg" alt="" width="1600" height="1067" loading="lazy">
   </section>
 
   </main>

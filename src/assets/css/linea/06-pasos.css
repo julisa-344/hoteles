@@ -7,7 +7,7 @@
 .m__ty { position: absolute; left: .75rem; top: 50%; width: 0; height: .5rem; translate: 0 -50%; border-radius: 99px; background: var(--tint-30); }
 .m__ty::after { content: ""; position: absolute; right: -.35rem; top: 50%; width: 2px; height: 1rem; translate: 0 -50%; background: var(--blue); opacity: 0; }
 .m__btn { display: flex; justify-content: center; align-items: center; gap: .4rem; padding: .6rem; border-radius: .6rem; font-weight: 500;
-  background: linear-gradient(180deg, var(--orange-light), var(--orange)); color: #003049; }
+  background: linear-gradient(180deg, var(--orange-light), var(--orange)); color: #00213a; }
 .m__ok { display: grid; place-items: center; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--blue); color: #fff; scale: 0; }
 .m__ok .i { width: .7rem; height: .7rem; }
 .m__st { gap: .6rem; }

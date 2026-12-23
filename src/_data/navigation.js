@@ -9,7 +9,7 @@ export default {
     id: "dd-producto",
     columns: [
       { title: "Recepción", items: [
-        { label: "Reservas y calendario", hint: "Ocupación y tarifas por habitación", href: "/#dia" },
+        { label: "Reservas y calendario", hint: "Ocupación y tarifas por habitación", href: "/reservas-y-calendario/" },
         { label: "Check-in y check-out", hint: "Early y late check-out incluidos", href: "/#dia" },
       ] },
       { title: "Housekeeping", items: [
@@ -35,17 +35,20 @@ export default {
       { label: "Bisnes Transportistas", hint: "Guías de transportista y liquidaciones", href: `${main}/cotizar/`, image: "/assets/img/fotos/menu-transportistas-foto.jpg", rubro: true, external: true, pending: "dominio por definir" },
     ],
   },
+  precios: { label: "Precios", href: "/precios/" },
   faq: { label: "Preguntas frecuentes", href: "/#preguntas" },
   acceso: { login: site.appLoginUrl, demo: "/solicitar-demo/" },
   footer: [
     { title: "Funciones", links: [
-      { label: "Reservas y calendario", href: "/#dia" },
+      { label: "Reservas y calendario", href: "/reservas-y-calendario/" },
       { label: "Tablero de housekeeping", href: "/#dia" },
       { label: "Motor de reservas", href: "/#dia" },
       { label: "Facturación y contabilidad", href: "/#conectado" },
     ] },
     { title: "Hotel", links: [
       { label: "Una estadía completa", href: "/#dia" },
+      { label: "Cada puesto del hotel", href: "/cada-puesto/" },
+      { label: "Precios", href: "/precios/" },
       { label: "Preguntas frecuentes", href: "/#preguntas" },
       { label: "Agendar una demo", href: "/solicitar-demo/" },
       { label: "Iniciar sesión", href: site.appLoginUrl },

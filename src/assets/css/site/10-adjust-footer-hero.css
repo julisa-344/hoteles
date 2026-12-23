@@ -3,10 +3,10 @@
 .ft__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.5rem; }
 .ft__grid > div:first-child { grid-column: 1 / -1; }
 .ft__grid > div:first-child p { max-width: 20rem; margin: .75rem 0 0 !important; }
-.ft h3 { margin: 0 0 .5rem; font-family: "Figtree", system-ui, sans-serif; font-weight: 600; color: #003049; }
+.ft h3 { margin: 0 0 .5rem; font-family: "Figtree", system-ui, sans-serif; font-weight: 600; color: #00213a; }
 .ft a { min-height: 2.5rem; color: #17395c; }
 .ft a:hover { color: var(--color-blue); }
-.ft__bar { margin-top: 2rem; border-top-color: rgb(0 48 73 / .12); }
+.ft__bar { margin-top: 2rem; border-top-color: rgb(0 33 58 / .12); }
 @media (min-width: 52rem) { .ft__grid { grid-template-columns: 1.6fr repeat(auto-fit, minmax(10rem, 1fr)); } .ft__grid > div:first-child { grid-column: auto; } }
 
 /* Footer según referencia: sin panel ni borde, fondo blanco con un resplandor celeste que sube desde abajo */
@@ -14,8 +14,8 @@
 .ft__grid > div:first-child p { margin-top: 1rem !important; color: #3c5a73; line-height: 1.5; }
 .ft h3 { margin-bottom: .75rem; font-size: 1.05rem; }
 .ft a { min-height: 2.25rem; }
-.ft__bar { justify-content: center; text-align: center; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgb(0 48 73 / .08); }
-.ft__bar small { font-weight: 500; color: #003049; }
+.ft__bar { justify-content: center; text-align: center; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgb(0 33 58 / .08); }
+.ft__bar small { font-weight: 500; color: #00213a; }
 
 /* Inicio: la cabecera vive dentro del hero (un solo contenedor). El hero arranca en el borde superior y la cabecera se superpone sin caja propia. */
 .home .hd { position: fixed; left: 0; right: 0; top: 0; }
@@ -33,12 +33,12 @@
   -webkit-backdrop-filter: blur(18px) saturate(170%); backdrop-filter: blur(18px) saturate(170%); }
 .home:not(.hd-solid) .hd__in { background: rgb(255 255 255 / .62); border-color: transparent; box-shadow: none;
   -webkit-backdrop-filter: blur(18px) saturate(170%); backdrop-filter: blur(18px) saturate(170%); }
-.home.hd-solid .hd__in { background: rgb(255 255 255 / .9); box-shadow: 0 10px 30px -22px rgb(0 48 73 / .5); }
+.home.hd-solid .hd__in { background: rgb(255 255 255 / .9); box-shadow: 0 10px 30px -22px rgb(0 33 58 / .5); }
 
 /* Inicio: la cabecera vuelve a ser una barra con margen y esquinas redondeadas, dentro del hero a sangre */
 .home .hd { padding: .75rem .75rem 0; }
-.home .hd__in { padding-inline: 1rem; border: 1px solid rgb(255 255 255 / .85); border-radius: 1.25rem; box-shadow: 0 12px 30px -18px rgb(0 48 73 / .35); }
-.home.hd-solid .hd__in { box-shadow: 0 12px 30px -18px rgb(0 48 73 / .45); }
+.home .hd__in { padding-inline: 1rem; border: 1px solid rgb(255 255 255 / .85); border-radius: 1.25rem; box-shadow: 0 12px 30px -18px rgb(0 33 58 / .35); }
+.home.hd-solid .hd__in { box-shadow: 0 12px 30px -18px rgb(0 33 58 / .45); }
 .home .hero__scene { padding-top: calc(clamp(2.5rem, 6vw, 4.5rem) + 4rem); }
 
 /* Inicio: el hero (contenedor) sin esquinas redondeadas, también en su animación de apertura */
@@ -63,7 +63,7 @@
 .plan--feat ul { border-top-color: rgb(255 255 255 / .28); }
 .plan--feat li { color: #fff; }
 .plan--feat li::before { background-color: rgb(255 255 255 / .28); }
-.plan--feat .btn--grad { --b: #fff; --t: var(--blue); --f: var(--orange); --ft: #003049; box-shadow: 0 14px 26px -12px rgb(0 0 0 / .35); }
+.plan--feat .btn--grad { --b: #fff; --t: var(--blue); --f: var(--orange); --ft: #00213a; box-shadow: 0 14px 26px -12px rgb(0 0 0 / .35); }
 @media (max-width: 63.99rem) { .plan--feat, .plan--feat:hover { transform: none; } }
 
 /* Elementos solo de diseño: ocultos en todas las páginas (antes solo lo estaban en el Inicio) */

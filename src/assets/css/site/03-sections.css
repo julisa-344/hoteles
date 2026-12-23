@@ -7,8 +7,8 @@
 /* Módulos (bento) */
 .bento { display: grid; gap: 1rem; grid-template-columns: 1fr; }
 .card { position: relative; padding: 1.75rem; border-radius: 1.5rem; background: rgb(255 255 255 / .75); border: 1px solid rgb(255 255 255 / .9);
-  box-shadow: 0 20px 50px -28px rgb(0 48 73 / .35); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); transition: transform .5s var(--ease-out), box-shadow .5s; }
-.card:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -28px rgb(0 48 73 / .45); }
+  box-shadow: 0 20px 50px -28px rgb(0 33 58 / .35); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); transition: transform .5s var(--ease-out), box-shadow .5s; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -28px rgb(0 33 58 / .45); }
 .card__ico { display: grid; place-items: center; width: 3rem; height: 3rem; margin-bottom: 1rem; border-radius: .9rem; background: linear-gradient(135deg, var(--blue), var(--blue)); color: #fff; }
 .card p { margin-top: .4rem; color: var(--text-soft); }
 .card--accent .card__ico { background: linear-gradient(135deg, var(--orange), #f77f00); color: var(--color-navy); }

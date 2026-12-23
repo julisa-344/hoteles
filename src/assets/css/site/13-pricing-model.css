@@ -5,7 +5,7 @@
 
 /* Página Precios: la banda de cielo arranca bajo la cabecera flotante */
 .pricing--page .pricing__band { padding-top: clamp(7.5rem, 11vw, 9rem); }
-.pricing--page .pricing__band h1 { max-width: none; margin: 0; font-family: "Outfit", "Figtree", system-ui, sans-serif; font-weight: 300; letter-spacing: -.035em; line-height: 1.08; font-size: clamp(2.25rem, 1.4rem + 3.4vw, 3.75rem); color: #003049; }
+.pricing--page .pricing__band h1 { max-width: none; margin: 0; font-family: "Outfit", "Figtree", system-ui, sans-serif; font-weight: 300; letter-spacing: -.035em; line-height: 1.08; font-size: clamp(2.25rem, 1.4rem + 3.4vw, 3.75rem); color: #00213a; }
 .pricing--page .pricing__band h1 em { color: var(--blue); }
 
 /* Planes: lista con checks dentro de cada tarjeta y bloque «Todos los planes incluyen» */
@@ -22,8 +22,8 @@
 /* Precios: «Todos los planes incluyen» bajo las tarjetas y bloque a medida */
 .incl--page { margin-top: 2.5rem; padding: 1.25rem 1.5rem; border: 1px solid var(--line); border-radius: var(--r-card); background: #fff; }
 .incl--page .incl__t { margin: 0 0 .75rem; }
-.custom { position: relative; isolation: isolate; display: grid; gap: 1.5rem; justify-items: start; align-items: center; min-height: 15rem; padding: clamp(2rem, 5vw, 3.5rem); border-radius: var(--r-card); overflow: hidden; color: #fff; background: linear-gradient(90deg, rgb(0 36 92 / .94) 0%, rgb(0 60 140 / .82) 48%, rgb(0 80 184 / .28) 100%), url("/assets/img/fotos/comercio-almacen-pexels-1200.jpg") 78% 22% / cover no-repeat; box-shadow: 0 24px 60px -28px rgb(0 48 73 / .55); }
-.custom__t h2 { margin: 0; font-family: "Outfit", "Figtree", system-ui, sans-serif; font-weight: 400; color: #fff; font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); letter-spacing: -.02em; line-height: 1.2; color: #003049; }
+.custom { position: relative; isolation: isolate; display: grid; gap: 1.5rem; justify-items: start; align-items: center; min-height: 15rem; padding: clamp(2rem, 5vw, 3.5rem); border-radius: var(--r-card); overflow: hidden; color: #fff; background: linear-gradient(90deg, rgb(0 36 92 / .94) 0%, rgb(0 60 140 / .82) 48%, rgb(0 80 184 / .28) 100%), url("/assets/img/fotos/comercio-almacen-pexels-1200.jpg") 78% 22% / cover no-repeat; box-shadow: 0 24px 60px -28px rgb(0 33 58 / .55); }
+.custom__t h2 { margin: 0; font-family: "Outfit", "Figtree", system-ui, sans-serif; font-weight: 400; color: #fff; font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); letter-spacing: -.02em; line-height: 1.2; color: #00213a; }
 .custom__t p { margin: .75rem 0 0; max-width: 34rem; color: rgb(255 255 255 / .9); }
 .custom__t h2 em { color: #ffb35c; }
 @media (min-width: 52rem) { .custom { grid-template-columns: 1fr auto; gap: 2.5rem; } }
@@ -39,13 +39,13 @@
 .plan__price--text { font-size: 2.25rem; }
 .plan--feat .plan__name { color: #fff; }
 .plan__mods { border: 1px solid var(--line); border-radius: 1rem; background: #f6f9fd; }
-.plan__mods summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 3rem; padding: 0 1rem; font-weight: 600; color: #003049; cursor: pointer; list-style: none; }
+.plan__mods summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 3rem; padding: 0 1rem; font-weight: 600; color: #00213a; cursor: pointer; list-style: none; }
 .plan__mods summary::-webkit-details-marker { display: none; }
 .plan__mods summary::after { content: ""; flex: none; width: .6rem; height: .6rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform .25s; }
 .plan__mods[open] summary::after { transform: rotate(-135deg); }
 .plan__mods summary:focus-visible { outline: 3px solid var(--blue-ui); outline-offset: 2px; border-radius: 1rem; }
 .plan__opts { display: grid; gap: .25rem; padding: .25rem .5rem .5rem; }
-.plan__opt { display: flex; align-items: center; gap: .75rem; min-height: 2.75rem; padding: 0 .5rem; border-radius: .75rem; color: #003049; cursor: pointer; transition: background .2s; }
+.plan__opt { display: flex; align-items: center; gap: .75rem; min-height: 2.75rem; padding: 0 .5rem; border-radius: .75rem; color: #00213a; cursor: pointer; transition: background .2s; }
 .plan__opt:hover { background: rgb(0 80 184 / .08); }
 .plan__opt:has(input:checked) { background: rgb(0 80 184 / .12); }
 .plan__opt input { appearance: none; flex: none; display: grid; place-content: center; width: 1.375rem; height: 1.375rem; margin: 0; border: 2px solid #9bb3cc; border-radius: .4rem; background: #fff; cursor: pointer; transition: background .2s, border-color .2s; }

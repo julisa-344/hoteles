@@ -1,6 +1,7 @@
 {%- set producto = navigation.producto -%}
 {%- set rubros = navigation.rubros -%}
 {%- set faq = navigation.faq -%}
+{%- set precios = navigation.precios -%}
   <header class="hd">
     <div class="wrap hd__in">
       <a class="brand brand--vertical" href="/" aria-label="Bisnes Hotel, inicio"><img class="brand__logo" src="{{ site.logo }}" alt="Bisnes" width="131" height="48"><span class="brand__v">hotel</span></a>
@@ -36,6 +37,7 @@
             </div>
           </div>
         </div>
+        <a href="{{ precios.href }}"{% if precios.href == page.url %} aria-current="page"{% endif %}>{{ precios.label }}</a>
         <a href="{{ faq.href }}">{{ faq.label }}</a>
       </nav>
       <div class="hd__act">
@@ -58,6 +60,7 @@
         <a href="{{ item.href }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}{% if item.pending %} data-pending="{{ item.pending }}"{% endif %}>{{ item.label }}{% if item.external %}<svg class="ico menu__ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg><span class="sr-only"> (sitio aparte, se abre en otra pestaña)</span>{% endif %}</a>
         {%- endfor %}
       </details>
+      <a class="menu__top" href="{{ precios.href }}">{{ precios.label }}</a>
       <a class="menu__top" href="{{ faq.href }}">{{ faq.label }}</a>
       <div class="menu__foot"><a class="btn btn--primary btn--block menu__cta" href="{{ navigation.acceso.demo }}" data-event="solicitud_demo" data-location="menu">Agendar una demo</a></div>
     </nav>

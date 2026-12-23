@@ -1,0 +1,54 @@
+---
+permalink: "/cada-puesto/"
+title: "Bisnes Hotel para cada puesto del hotel · Bisnes Hotel"
+description: "Recepción, housekeeping, administración y contabilidad trabajan sobre los mismos datos del hotel."
+css:
+  - site
+  - linea
+  - vertical
+scripts:
+  - src: "/assets/js/site.js"
+  - src: "/assets/js/roles-tabs.js"
+---
+  <main id="contenido">
+
+    <section id="roles" class="sec wrap" aria-labelledby="h-roles">
+      <div class="head"><span class="tag rv">Para todo el equipo</span><h1 id="h-roles" class="h-big rv" style="--i:1">Cada puesto ve <em>lo que necesita</em></h1><p class="rv" style="--i:2">Recepción, limpieza, administración y contabilidad trabajan sobre los mismos datos.</p></div>
+      <div class="puestos rv" data-roles>
+        <div class="puestos__tabs" role="tablist" aria-label="Puestos del hotel">
+          <button type="button" role="tab" id="tab-recepcion" aria-controls="panel-recepcion" aria-selected="true">Recepción</button>
+          <button type="button" role="tab" id="tab-housekeeping" aria-controls="panel-housekeeping" aria-selected="false">Housekeeping</button>
+          <button type="button" role="tab" id="tab-administracion" aria-controls="panel-administracion" aria-selected="false">Dueño y administración</button>
+          <button type="button" role="tab" id="tab-contabilidad" aria-controls="panel-contabilidad" aria-selected="false">Contabilidad</button>
+        </div>
+        <div class="puestos__panels">
+          <div class="puestos__panel is-active" role="tabpanel" id="panel-recepcion" aria-labelledby="tab-recepcion">
+            <p>Reserva por tipo de habitación, asigna la habitación física y cobra en la misma pantalla.</p>
+            <div class="puestos__stage" aria-hidden="true"><div class="cierre__win"><div class="cierre__bar"><i></i><i></i><i></i><span>Bisnes Hotel</span></div><div class="puestos__screen"><div class="cierre__head"><b>Llegadas de hoy</b><span>Ejemplo</span></div><ul class="puestos__rows"><li><span>Habitación 204 · Matrimonial</span><em class="is-warn">Por llegar</em></li><li><span>Habitación 105 · Doble</span><em class="is-ok">Check-in hecho</em></li><li><span>Habitación 301 · Suite</span><em class="is-warn">Pendiente de pago</em></li><li><span>Habitación 102 · Doble</span><em class="is-ok">Check-in hecho</em></li></ul></div></div></div>
+          </div>
+          <div class="puestos__panel" role="tabpanel" id="panel-housekeeping" aria-labelledby="tab-housekeeping">
+            <p>Cada salida genera su tarea y el tablero muestra qué habitación limpiar primero.</p>
+            <div class="puestos__stage" aria-hidden="true"><div class="cierre__win"><div class="cierre__bar"><i></i><i></i><i></i><span>Bisnes Hotel</span></div><div class="puestos__screen"><div class="cierre__head"><b>Tablero de limpieza</b><span>Ejemplo</span></div><div class="puestos__board"><div><span>Sucias</span><b>204<br>301</b></div><div><span>En limpieza</span><b>105</b></div><div><span>Limpias</span><b>102<br>203</b></div><div><span>Bloqueadas</span><b>401</b></div></div></div></div></div>
+          </div>
+          <div class="puestos__panel" role="tabpanel" id="panel-administracion" aria-labelledby="tab-administracion">
+            <p>Ocupación, reservas directas, cobros y caja del hotel, sin volver a digitar.</p>
+            <div class="puestos__stage" aria-hidden="true"><div class="cierre__win"><div class="cierre__bar"><i></i><i></i><i></i><span>Bisnes Hotel</span></div><div class="puestos__screen"><div class="cierre__head"><b>Resumen del día</b><span>Ejemplo</span></div><div class="puestos__kpis"><div><span>Ocupación</span><b>78 %</b></div><div><span>Reservas directas</span><b>12</b></div><div><span>Cobros</span><b>S/ 2,450.00</b></div><div><span>Caja</span><b>S/ 1,180.00</b></div></div></div></div></div>
+          </div>
+          <div class="puestos__panel" role="tabpanel" id="panel-contabilidad" aria-labelledby="tab-contabilidad">
+            <p>Asientos automáticos, libros PLE y archivos SIRE desde las reservas facturadas.</p>
+            <div class="puestos__stage" aria-hidden="true"><div class="cierre__win"><div class="cierre__bar"><i></i><i></i><i></i><span>Bisnes Hotel</span></div><div class="puestos__screen"><div class="cierre__head"><b>Cierre del mes</b><span>Ejemplo</span></div><ul class="puestos__rows"><li><span>Comprobantes electrónicos</span><em class="is-ok">Enviados</em></li><li><span>Asientos contables</span><em class="is-ok">Generados</em></li><li><span>Libros PLE</span><em class="is-ok">Listos</em></li><li><span>Archivos SIRE</span><em class="is-ok">Listos</em></li></ul></div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="path__cta bookweb__cta rv"><a class="btn btn--primary btn--lg" href="/solicitar-demo/" data-event="solicitud_demo" data-location="roles">Agendar una demo</a></div>
+      {# Tarjetas anteriores
+      <ul class="erp">
+        <li class="erp__it rv"><h3>Recepción</h3><p>Reserva, asigna la habitación y cobra sin salir de la pantalla. Tipos de habitación y habitaciones físicas, en un solo lugar.</p></li>
+        <li class="erp__it rv" style="--i:1"><h3>Housekeeping</h3><p>Cada salida genera su tarea y el tablero muestra qué habitación limpiar primero.</p></li>
+        <li class="erp__it rv" style="--i:2"><h3>Dueño y administración</h3><p>Ocupación, reservas directas, cobros y caja del hotel, sin volver a digitar.</p></li>
+        <li class="erp__it rv" style="--i:3"><h3>Contabilidad</h3><p>Asientos automáticos, libros PLE y archivos SIRE desde las reservas facturadas.</p></li>
+      </ul>
+      #}
+    </section>
+
+  </main>

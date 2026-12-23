@@ -5,7 +5,7 @@
    Referencia: src/components/ui/arrow-fill-button.tsx (misma geometría, easing y 450 ms)
    ========================================================================== */
 .btn {
-  --b: linear-gradient(180deg, var(--orange-light) 0%, var(--orange) 100%); --t: #003049; --f: #003049; --ft: #fff;
+  --b: linear-gradient(180deg, var(--orange-light) 0%, var(--orange) 100%); --t: #00213a; --f: #00213a; --ft: #fff;
   --h: 3rem; --ir: .35rem; --ic: calc(var(--h) - 2 * var(--ir)); --px: 1.75rem;
   --ease-afb: cubic-bezier(.785, .135, .15, .86); --dur: .45s;
   position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center;
@@ -15,8 +15,8 @@
   transition: transform .25s, box-shadow .25s;
 }
 .btn:hover { transform: none; }
-.btn--blue, .btn--grad { --b: linear-gradient(180deg, var(--blue-light) 0%, var(--blue) 100%); --t: #fff; --f: var(--orange); --ft: #003049; }
-.btn--paper, .btn--glass { --b: #fff; --t: #003049; --f: var(--blue); --ft: #fff; }
+.btn--blue, .btn--grad { --b: linear-gradient(180deg, var(--blue-light) 0%, var(--blue) 100%); --t: #fff; --f: var(--orange); --ft: #00213a; }
+.btn--paper, .btn--glass { --b: #fff; --t: #00213a; --f: var(--blue); --ft: #fff; }
 .btn--line { --b: #fff; --t: var(--blue); --f: var(--blue); --ft: #fff; box-shadow: inset 0 0 0 2px var(--blue); }
 .btn--lg { --h: 3.5rem; --px: 2rem; font-size: 1.0625rem; }
 .btn--sm { --h: 2.75rem; --px: 1.25rem; }
@@ -58,16 +58,16 @@
 .btn.btn.btn--block { width: 100%; }
 @media (max-width: 40rem) { .hd__act .btn.btn { --px: 1rem; } }
 /* Button naranja: círculo y relleno blanco (texto y flecha en azul oscuro por contraste) */
-.btn--primary, .btn--ink { --f: #fff; --ft: #003049; }
+.btn--primary, .btn--ink { --f: #fff; --ft: #00213a; }
 
 [hidden] { display: none !important; }
 
 /* Precios: frecuencia de pago como interruptor secundario (el selector de negocio sigue siendo el control principal) */
 .bill { display: inline-flex; align-items: center; gap: .75rem; font-family: "Figtree", system-ui, sans-serif; font-size: 1rem; }
 .bill__l { color: #2c4f6b; }
-.bill__l.is-on { color: #003049; font-weight: 600; }
-.bill__sw { position: relative; width: 3rem; height: 1.75rem; padding: 0; border: 0; border-radius: 999px; background: rgb(0 48 73 / .25); cursor: pointer; transition: background .3s; }
-.bill__sw::after { content: ""; position: absolute; top: .25rem; left: .25rem; width: 1.25rem; height: 1.25rem; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgb(0 48 73 / .3); transition: transform .3s; }
+.bill__l.is-on { color: #00213a; font-weight: 600; }
+.bill__sw { position: relative; width: 3rem; height: 1.75rem; padding: 0; border: 0; border-radius: 999px; background: rgb(0 33 58 / .25); cursor: pointer; transition: background .3s; }
+.bill__sw::after { content: ""; position: absolute; top: .25rem; left: .25rem; width: 1.25rem; height: 1.25rem; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgb(0 33 58 / .3); transition: transform .3s; }
 .bill__sw[aria-checked="true"] { background: var(--blue); }
 .bill__sw[aria-checked="true"]::after { transform: translateX(1.25rem); }
 .bill__sw:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
@@ -76,7 +76,7 @@
 
 /* Precios (versión B) más limpia: fondo casi blanco, sin degradado azul, selector sin borde ni sombra */
 .hero--plans { background: linear-gradient(180deg, var(--tint-6) 0%, #ffffff 100%); }
-.hero--plans h1 { color: #003049; }
+.hero--plans h1 { color: #00213a; }
 .hero--plans .hero__copy p { color: #3c5a73; }
 #seg-negocio { background: var(--tint-10); border-color: transparent; box-shadow: none; }
 #seg-negocio button { color: #17395c; }

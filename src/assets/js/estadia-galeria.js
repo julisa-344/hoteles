@@ -99,15 +99,15 @@
     }, 400);
   }
   function syncRing() {
-    if (!ring) return;
+    var offscreen = away || document.hidden;
     var video = activeVideo();
-    if (hovering || away || document.hidden) {
-      ring.pause();
-      if (video) video.pause();
-    } else {
-      ring.play();
-      if (video && !reduced) { var resumed = video.play(); if (resumed) resumed.catch(function () {}); }
+    if (video && !reduced) {
+      if (offscreen) video.pause();
+      else if (video.paused && !video.ended) { var resumed = video.play(); if (resumed) resumed.catch(function () {}); }
     }
+    if (!ring) return;
+    if (hovering || offscreen) ring.pause();
+    else ring.play();
   }
   function startRing() {
     if (ring) ring.cancel();

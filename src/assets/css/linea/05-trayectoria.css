@@ -1,7 +1,7 @@
 /* ═══ 5. Trayectoria: titular fijo a la izquierda, texto que aparece palabra a palabra y cifras apiladas (js/animaciones.js) ═══ */
 .tray { padding-block: var(--section-y); }
 .tray__grid { display: grid; gap: 2.5rem; max-width: 64rem; margin-inline: auto; }
-.tray__img { width: 11rem; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r-piece); box-shadow: 0 18px 36px -24px rgb(0 48 73 / .45); }
+.tray__img { width: 11rem; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r-piece); box-shadow: 0 18px 36px -24px rgb(0 33 58 / .45); }
 .tray h2 { margin-top: 1.5rem; }
 .tray__lead { max-width: 34rem; margin: 0; font-size: clamp(1.15rem, 1rem + .5vw, 1.45rem); line-height: 1.5; color: var(--ink); }
 .tray__lead .tw { transition: opacity .25s, color .25s; }

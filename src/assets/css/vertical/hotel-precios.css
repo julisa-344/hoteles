@@ -1,0 +1,10 @@
+.pr-modes { padding-bottom: 0; }
+.pr-grid { display: grid; gap: 1rem; margin: 0; padding: 0; list-style: none; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.pr-grid li { padding: clamp(1.25rem, 2.5vw, 1.75rem); border-radius: 1.5rem; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-float); }
+.pr-grid h3 { margin: 0 0 .5rem; font-size: var(--text-h3); color: var(--text); }
+.pr-grid p { margin: 0; font-size: 1rem; color: var(--text-soft); }
+
+.pr-quote { max-width: 38rem; margin-inline: auto; scroll-margin-top: 6rem; }
+.pr-quote .formcard { margin: 0; }
+#planes { scroll-margin-top: 6rem; }
+.rc-hero .h-big { text-align: center; }

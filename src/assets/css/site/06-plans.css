@@ -1,9 +1,9 @@
 /* ═══ Planes · banda de cielo + tarjetas que la cruzan (referencia del usuario) ═══ */
 .pricing { padding-bottom: var(--section-y); }
-.pricing__band { position: relative; isolation: isolate; overflow: hidden; margin: .75rem; padding: clamp(3rem, 6vw, 5rem) var(--gutter) 11rem; border-radius: 2rem; text-align: center; color: #003049;
+.pricing__band { position: relative; isolation: isolate; overflow: hidden; margin: .75rem; padding: clamp(3rem, 6vw, 5rem) var(--gutter) 11rem; border-radius: 2rem; text-align: center; color: #00213a;
   background: radial-gradient(60% 60% at 50% 0%, rgb(255 255 255 / .55), transparent 70%), linear-gradient(180deg, var(--tint-50) 0%, var(--tint-30) 60%, var(--tint-15) 100%); }
 .pricing__band .head { margin-bottom: 1.75rem; }
-.pricing__band h2 { font-family: "Outfit", "Figtree", system-ui, sans-serif; font-weight: 300; letter-spacing: -.035em; color: #003049; }
+.pricing__band h2 { font-family: "Outfit", "Figtree", system-ui, sans-serif; font-weight: 300; letter-spacing: -.035em; color: #00213a; }
 .pricing__band h2 em { color: var(--blue); }
 .pricing__band .head p { color: #17395c; }
 
@@ -22,7 +22,7 @@
 .plan__head h3 { font-family: "Outfit", "Figtree", system-ui, sans-serif; font-weight: 400; font-size: 1.25rem; letter-spacing: -.01em; }
 .plan__ic { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; color: #fff; background: linear-gradient(180deg, var(--blue-light), var(--blue)); }
 .plan__ic .ico { width: 1.2rem; height: 1.2rem; }
-.plan__price { font-family: "Outfit", "Figtree", system-ui, sans-serif; font-weight: 300; font-size: 2.9rem; letter-spacing: -.03em; color: #003049; }
+.plan__price { font-family: "Outfit", "Figtree", system-ui, sans-serif; font-weight: 300; font-size: 2.9rem; letter-spacing: -.03em; color: #00213a; }
 .plan__price small { font-family: "Figtree", system-ui, sans-serif; font-weight: 400; }
 .plan ul { gap: .75rem; padding-top: 1.25rem; border-top: 1px solid #e8eef6; }
 .plan li { display: flex; align-items: flex-start; gap: .65rem; }

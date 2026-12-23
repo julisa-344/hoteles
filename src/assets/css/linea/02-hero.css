@@ -11,5 +11,5 @@
 .hero__card { margin-top: clamp(3rem, 6vw, 5rem); }
 .hero__card .shot { padding: 10px; background: rgb(255 255 255 / .62); border: 1px solid rgb(255 255 255 / .85); border-radius: 1.75rem;
   backdrop-filter: var(--glass); -webkit-backdrop-filter: var(--glass);
-  box-shadow: 0 24px 60px -24px rgb(0 48 73 / .35), inset 0 1px 0 rgb(255 255 255 / .7); }
+  box-shadow: 0 24px 60px -24px rgb(0 33 58 / .35), inset 0 1px 0 rgb(255 255 255 / .7); }
 .hero__card .shot img { border-radius: 1.15rem; }

@@ -6,19 +6,19 @@
 :root {
   --font-title: "Outfit", "Figtree", system-ui, sans-serif; --font-body: "Figtree", system-ui, sans-serif;
   --weight-title: 300; --weight-body: 400; --weight-strong: 500;
-  --text: #003049; --text-soft: #4a6a80; --line: #dfe8f1;
-  --ink: #003049; --blue-ui: var(--blue); --blue-ui-2: var(--blue);
+  --text: #00213a; --text-soft: #4a6a80; --line: #dfe8f1;
+  --ink: #00213a; --blue-ui: var(--blue); --blue-ui-2: var(--blue);
   --sky: linear-gradient(180deg, var(--tint-50) 0%, var(--tint-30) 55%, var(--tint-10) 100%);
 }
 h1, h2, h3 { letter-spacing: -.035em; }
 h3 { font-weight: 400; letter-spacing: -.015em; }
 a { color: var(--blue-ui); }
 em { color: var(--blue-ui); }
-.tag { border-color: transparent; font-weight: 500; box-shadow: 0 6px 16px -10px rgb(0 48 73 / .35); }
+.tag { border-color: transparent; font-weight: 500; box-shadow: 0 6px 16px -10px rgb(0 33 58 / .35); }
 
 /* Botones: rectángulo redondeado; oscuro = principal, blanco = secundario, naranja solo como acento */
 .btn { border-radius: .75rem; font-weight: 500; }
-.btn--primary, .btn--ink { background: linear-gradient(180deg, var(--orange-light) 0%, var(--orange) 100%); color: #003049; box-shadow: 0 12px 24px -10px color-mix(in srgb, var(--orange) 65%, transparent); }
+.btn--primary, .btn--ink { background: linear-gradient(180deg, var(--orange-light) 0%, var(--orange) 100%); color: #00213a; box-shadow: 0 12px 24px -10px color-mix(in srgb, var(--orange) 65%, transparent); }
 .btn--primary:hover, .btn--ink:hover { background: linear-gradient(180deg, var(--orange-hover-top) 0%, var(--orange-hover-bot) 100%); }
 .btn--glass, .btn--paper { background: #fff; color: var(--ink); border-color: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
 .btn--glass:hover, .btn--paper:hover { background: #f1f7fd; }
@@ -62,7 +62,7 @@ em { color: var(--blue-ui); }
 .story__stage { position: relative; height: var(--stage); }
 @media (max-width: 40rem) { .story { --band: 9.5rem; } }
 
-.hero--home { --ink: #003049; position: absolute; isolation: isolate; overflow: hidden; left: .75rem; right: .75rem; top: .75rem; margin: 0; padding: 0;
+.hero--home { --ink: #00213a; position: absolute; isolation: isolate; overflow: hidden; left: .75rem; right: .75rem; top: .75rem; margin: 0; padding: 0;
   height: calc(var(--full) - (var(--full) - var(--band)) * var(--c)); border-radius: 2rem; color: var(--ink); background: var(--tint-30); text-align: center;
   animation: hOpen 1s var(--ease-out) both; }
 @keyframes hOpen { from { clip-path: inset(0 0 100% 0 round 2rem); } to { clip-path: inset(0 0 0 0 round 2rem); } }
@@ -84,7 +84,7 @@ em { color: var(--blue-ui); }
 .hero--home .hero__copy > p { margin: 1.25rem auto 0; max-width: 30rem; font-family: "Figtree", system-ui, sans-serif; font-size: var(--text-lead); color: #17395c; animation-delay: 1.55s; }
 .hero__paths { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.75rem; animation-delay: 1.85s; }
 .hero--home .btn { font-family: "Figtree", system-ui, sans-serif; font-weight: 500; border-radius: .6rem; min-height: 3.25rem; padding: 0 1.75rem; }
-.btn--ink { background: linear-gradient(180deg, var(--orange-light) 0%, var(--orange) 100%); color: #003049; box-shadow: 0 12px 24px -10px color-mix(in srgb, var(--orange) 65%, transparent); } .btn--ink:hover { background: linear-gradient(180deg, var(--orange-hover-top) 0%, var(--orange-hover-bot) 100%); }
+.btn--ink { background: linear-gradient(180deg, var(--orange-light) 0%, var(--orange) 100%); color: #00213a; box-shadow: 0 12px 24px -10px color-mix(in srgb, var(--orange) 65%, transparent); } .btn--ink:hover { background: linear-gradient(180deg, var(--orange-hover-top) 0%, var(--orange-hover-bot) 100%); }
 .btn--paper { color: var(--ink); background: #fff; } .btn--paper:hover { background: #f1f7fd; }
 @keyframes hIn { from { opacity: 0; transform: translateY(14px); filter: blur(14px); } to { opacity: 1; transform: none; filter: none; } }
 
@@ -92,7 +92,7 @@ em { color: var(--blue-ui); }
 .hero__card { position: relative; z-index: 2; width: min(46rem, 94%); margin: clamp(2rem, 4vw, 3rem) auto 0; will-change: transform; }
 .hero__card-in { position: relative; animation: hCard 1.2s var(--ease-out) 1.3s both; }
 @keyframes hCard { from { opacity: 0; transform: translateY(150px); } to { opacity: 1; transform: none; } }
-.hero--home .shot { transform: none; border-radius: 1.5rem; border: 1px solid rgb(255 255 255 / .7); box-shadow: 0 30px 60px -28px rgb(0 48 73 / .45); }
+.hero--home .shot { transform: none; border-radius: 1.5rem; border: 1px solid rgb(255 255 255 / .7); box-shadow: 0 30px 60px -28px rgb(0 33 58 / .45); }
 .hero--home .shot img { aspect-ratio: 16 / 9; object-position: left top; }
 
 .after-hero, .hero--home + .after-hero { padding-top: 3rem; }
@@ -109,5 +109,5 @@ em { color: var(--blue-ui); }
 }
 
 /* Botón de la cabecera a juego con el hero (oscuro, sin naranja) */
-.hd .btn--primary { background: linear-gradient(180deg, var(--orange-light) 0%, var(--orange) 100%); color: #003049; box-shadow: 0 12px 24px -10px color-mix(in srgb, var(--orange) 65%, transparent); border-radius: .75rem; font-family: "Figtree", system-ui, sans-serif; font-weight: 500; }
+.hd .btn--primary { background: linear-gradient(180deg, var(--orange-light) 0%, var(--orange) 100%); color: #00213a; box-shadow: 0 12px 24px -10px color-mix(in srgb, var(--orange) 65%, transparent); border-radius: .75rem; font-family: "Figtree", system-ui, sans-serif; font-weight: 500; }
 .hd .btn--primary:hover { background: linear-gradient(180deg, var(--orange-hover-top) 0%, var(--orange-hover-bot) 100%); }

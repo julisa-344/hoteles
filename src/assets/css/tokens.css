@@ -7,7 +7,7 @@
      Blanco sobre azul ≈ 8:1 (AA). Sobre naranja va texto navy (≈ 5:1); el blanco no cumple. */
   --blue: #0050b8;
   --orange: #ff7800;
-  --color-navy: #003049;
+  --color-navy: #00213a;
   --color-sand-warm: #fcbf49;
   --color-blue: var(--blue);
   --color-blue-deep: var(--blue);
@@ -29,7 +29,7 @@
   --tint-6: #eff4fb;
 
   /* Color · roles (extensión) */
-  --text: #003049;            /* ~13:1 sobre blanco */
+  --text: #00213a;            /* ~13:1 sobre blanco */
   --text-soft: #4b6477;       /* ~6,2:1 sobre blanco */
   --bg-page: #ffffff;
   --bg-tint: #f4f8fb;
@@ -78,8 +78,8 @@
   --radius-pill: 999px;
 
   /* Sombras (tintadas de navy) */
-  --shadow-sm: 0 1px 2px rgb(0 48 73 / .08);
-  --shadow-float: 0 18px 40px -12px rgb(0 48 73 / .18), 0 2px 6px rgb(0 48 73 / .06);
+  --shadow-sm: 0 1px 2px rgb(0 33 58 / .08);
+  --shadow-float: 0 18px 40px -12px rgb(0 33 58 / .18), 0 2px 6px rgb(0 33 58 / .06);
   --shadow-cta: 0 10px 24px -8px color-mix(in srgb, var(--orange) 55%, transparent);
 
   --target-min: 2.75rem;      /* 44 px táctil */
@@ -108,7 +108,7 @@
   --glass-light: rgb(255 255 255 / .62);
   --glass-light-line: rgb(255 255 255 / .85);
   --glass-blur: saturate(180%) blur(18px);
-  --shadow-glass: 0 24px 60px -24px rgb(0 48 73 / .35), inset 0 1px 0 rgb(255 255 255 / .7);
+  --shadow-glass: 0 24px 60px -24px rgb(0 33 58 / .35), inset 0 1px 0 rgb(255 255 255 / .7);
   --highlight-on-dark: var(--color-sand-warm);   /* palabra resaltada sobre azul */
 
   /* Movimiento (Apple-like: salida larga y suave) */

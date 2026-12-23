@@ -1,0 +1,108 @@
+---
+permalink: "/precios/"
+title: "Precios del software para hoteles · Bisnes Hotel"
+description: "Cotiza Bisnes Hotel según el número de habitaciones y lo que necesites: motor de reservas o PMS completo."
+css:
+  - site
+  - linea
+  - vertical
+  - vertical/hotel-reservas.css
+  - vertical/hotel-precios.css
+scripts:
+  - src: "/assets/js/site.js"
+---
+  <main id="contenido">
+
+    <section class="sec wrap rc-hero" aria-labelledby="h1">
+      <span class="tag rv">Precios</span>
+      <h1 id="h1" class="h-big rv" style="--i:1"><span>El precio se arma</span> <span>según tu hotel</span></h1>
+      <p class="rc-lead rv" style="--i:2">Cuéntanos cuántas habitaciones tienes y qué quieres resolver.</p>
+      <a class="btn btn--primary btn--lg rv" style="--i:3" href="#cotizar">Pedir cotización</a>
+    </section>
+
+    <section id="planes" class="sec wrap pr-modes" aria-labelledby="h-planes">
+      <div class="rc-head">
+        <h2 id="h-planes" class="rv">Dos formas <em>de usar Bisnes Hotel</em></h2>
+        <p class="rv" style="--i:1">Elige según lo que tu hotel necesita hoy.</p>
+      </div>
+      <div class="plans">
+        <article class="plan rv">
+          <div class="plan__top"><span class="plan__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><p class="plan__q">¿Quieres vender por internet?</p></div>
+          <h3>Motor de reservas</h3>
+          <p>Recibe reservas desde tu web, con inventario por tipo de habitación.</p>
+          <ul><li>Reserva y pago en línea</li><li>Cupones de descuento</li><li>Planes de tarifa y políticas de cancelación</li></ul>
+          <p class="plan__for">Para hoteles y hostales que empiezan a vender directo.</p>
+          <a class="btn btn--ink" href="#cotizar">Cotizar motor de reservas</a>
+        </article>
+        <article class="plan plan--pms rv" style="--i:1">
+          <div class="plan__top"><span class="plan__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V5a2 2 0 012-2h10a2 2 0 012 2v16M9 7h1M14 7h1M9 11h1M14 11h1M10 21v-5h4v5"/></svg></span><p class="plan__q">¿Quieres operar todo el hotel?</p></div>
+          <h3>PMS completo</h3>
+          <p>Opera el día a día, con habitaciones físicas asignadas a cada estadía.</p>
+          <ul><li>Calendario, check-in y check-out</li><li>Housekeeping y early o late check-out</li><li>Punto de venta con cargo a la habitación</li><li>Facturación SUNAT y contabilidad</li></ul>
+          <p class="plan__for">Para hoteles que operan toda la estadía en un solo lugar.</p>
+          <a class="btn btn--primary" href="#cotizar">Cotizar PMS completo</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec wrap" aria-labelledby="h-define">
+      <div class="rc-head">
+        <h2 id="h-define" class="rv">Qué define <em>tu precio</em></h2>
+        <p class="rv" style="--i:1">Tres datos bastan para preparar tu propuesta.</p>
+      </div>
+      <ul class="pr-grid">
+        <li class="rv"><h3>Tus habitaciones</h3><p>El tamaño del hotel.</p></li>
+        <li class="rv" style="--i:1"><h3>El modo</h3><p>Motor de reservas o PMS completo.</p></li>
+        <li class="rv" style="--i:2"><h3>Lo que sumes</h3><p>Página web y carga inicial de tus habitaciones.</p></li>
+      </ul>
+    </section>
+
+    <section class="sec wrap" aria-labelledby="h-inicio">
+      <div class="rc-head">
+        <h2 id="h-inicio" class="rv">Qué pasa <em>después de cotizar</em></h2>
+        <p class="rv" style="--i:1">Instalación, capacitación, datos y soporte.</p>
+      </div>
+      <ul class="pr-grid">
+        <li class="rv"><h3>Instalación</h3><p>En 15 días.</p></li>
+        <li class="rv" style="--i:1"><h3>Capacitación</h3><p>3 sesiones para tu equipo.</p></li>
+        <li class="rv" style="--i:2"><h3>Tus datos</h3><p>Cargamos tus habitaciones, tarifas y reservas futuras.</p></li>
+        <li class="rv" style="--i:3"><h3>Soporte</h3><p>Respuesta en 4 horas hábiles.</p></li>
+      </ul>
+    </section>
+
+    <section id="cotizar" class="sec wrap pr-quote" aria-labelledby="h-cotizar">
+      <div class="formcard rv">
+        <span class="tag">Cotización</span>
+        <h2 id="h-cotizar" style="font-size:var(--text-h2)">Pide tu <em>precio</em></h2>
+        <form data-event="solicitud_demo" data-location="precios" novalidate>
+          <div class="field"><label for="n">Tu nombre</label><input id="n" name="nombre" autocomplete="name"></div>
+          <div class="field"><label for="e">Nombre del hotel</label><input id="e" name="hotel" autocomplete="organization"></div>
+          <div class="field"><label for="h">Número de habitaciones</label><input id="h" name="habitaciones" type="number" min="1" inputmode="numeric"></div>
+          <div class="field"><label for="w">WhatsApp</label><input id="w" name="whatsapp" type="tel" autocomplete="tel"></div>
+          <button class="btn btn--primary btn--lg btn--block" type="submit">Pedir cotización</button>
+          <p class="sent" role="status">Prototipo: aquí se enviaría la solicitud y se registraría el evento «solicitud_demo».</p>
+          <p class="fine">Al continuar aceptas la <a href="#">política de privacidad</a>.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="sec wrap faq2" aria-labelledby="h-faq">
+      <div class="faq2__side">
+        <span class="tag rv">Dudas comunes</span>
+        <h2 id="h-faq" class="h-big rv" style="--i:1"><span>Antes de</span> <span>cotizar</span></h2>
+      </div>
+      <div class="faq">
+        <details class="rv"><summary>¿Por qué no publican un precio fijo?</summary><div class="ans">Cada hotel opera distinto. La propuesta se arma según su tamaño y necesidades.</div></details>
+        <details class="rv"><summary>¿Puedo empezar solo con el motor de reservas?</summary><div class="ans">Sí. Se puede ampliar a PMS completo cuando el hotel crece.</div></details>
+        <details class="rv"><summary>¿Hay un tiempo mínimo de contrato?</summary><div class="ans">No. El plan es mensual y se cancela con 30 días de aviso.</div></details>
+        <details class="rv"><summary>¿La pasarela de pagos cobra aparte?</summary><div class="ans">Sí. Niubiz o Izipay cobran su comisión según tu contrato con ellos.</div></details>
+      </div>
+    </section>
+
+    <section class="cta cta--foto on-blue" aria-labelledby="h-cta">
+    <div class="wrap"><h2 id="h-cta" class="rv">Empieza <em>en tres pasos</em></h2><p class="rv" style="--i:1">Nos cuentas de tu hotel, ves el sistema y recibes tu propuesta.</p>
+      <div class="hero__cta rv" style="--i:2"><a class="btn btn--primary btn--lg" href="/solicitar-demo/" data-event="solicitud_demo" data-location="precios_final">Agendar una demo</a></div></div>
+    <img class="cta__foto" src="/assets/img/fotos/checkin-tarjeta.jpg" alt="" width="1600" height="1067" loading="lazy">
+  </section>
+
+  </main>

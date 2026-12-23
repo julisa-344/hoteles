@@ -1,0 +1,128 @@
+---
+permalink: "/reservas-y-calendario/"
+title: "Reservas y calendario para hoteles · Bisnes Hotel"
+description: "Calendario por habitación, ficha de reserva, tarifas según ocupación y disponibilidad por fechas en un solo sistema para tu hotel."
+css:
+  - site
+  - linea
+  - vertical
+  - vertical/hotel-reservas.css
+scripts:
+  - src: "/assets/js/site.js"
+---
+  <main id="contenido">
+
+    <section class="sec wrap rc-hero" aria-labelledby="h1">
+      <span class="tag rv">Recepción</span>
+      <h1 id="h1" class="h-big rv" style="--i:1"><span>Tus reservas,</span> <span>en un solo calendario</span></h1>
+      <p class="rc-lead rv" style="--i:2">Mira quién llega, quién sale y qué habitación sigue libre.</p>
+      <a class="btn btn--primary btn--lg rv" style="--i:3" href="/solicitar-demo/" data-event="solicitud_demo" data-location="reservas_hero">Agendar una demo</a>
+    </section>
+
+    <section class="sec wrap" aria-labelledby="h-cal">
+      <div class="rc-head">
+        <h2 id="h-cal" class="rv">Cada habitación, <em>día por día</em></h2>
+        <p class="rv" style="--i:1">Reservas y bloqueos en una línea de tiempo, con el estado de limpieza.</p>
+      </div>
+      <figure class="rc-panel rv" style="--i:2">
+        <div class="rc-scroll" tabindex="0" role="region" aria-label="Calendario de ejemplo por habitación">
+          <div class="rc-cal" aria-hidden="true">
+            <div class="rc-cal__row rc-cal__row--head"><b>Habitación</b><span>Lun 14</span><span>Mar 15</span><span>Mié 16</span><span>Jue 17</span><span>Vie 18</span><span>Sáb 19</span><span>Dom 20</span></div>
+            <div class="rc-cal__row"><b><i class="rc-dot rc-dot--clean"></i>101</b><u class="rc-bar rc-bar--in" style="grid-column:2 / 5">Check-in</u><u class="rc-bar rc-bar--ok" style="grid-column:6 / 9">Confirmada</u></div>
+            <div class="rc-cal__row"><b><i class="rc-dot rc-dot--dirty"></i>102</b><u class="rc-bar rc-bar--ok" style="grid-column:3 / 6">Confirmada</u></div>
+            <div class="rc-cal__row"><b><i class="rc-dot rc-dot--busy"></i>103</b><u class="rc-bar rc-bar--wait" style="grid-column:2 / 4">Pendiente</u><u class="rc-bar rc-bar--in" style="grid-column:5 / 8">Check-in</u></div>
+            <div class="rc-cal__row"><b><i class="rc-dot rc-dot--off"></i>201</b><u class="rc-bar rc-bar--off" style="grid-column:2 / 4">Bloqueada</u><u class="rc-bar rc-bar--ok" style="grid-column:5 / 9">Confirmada · Late</u></div>
+            <div class="rc-cal__row"><b><i class="rc-dot rc-dot--clean"></i>202</b><u class="rc-bar rc-bar--ok" style="grid-column:4 / 7">Early · Confirmada</u></div>
+          </div>
+        </div>
+        <ul class="rc-legend">
+          <li><i class="rc-dot rc-dot--clean"></i>Limpia</li>
+          <li><i class="rc-dot rc-dot--dirty"></i>Sucia</li>
+          <li><i class="rc-dot rc-dot--busy"></i>En limpieza</li>
+          <li><i class="rc-dot rc-dot--off"></i>Bloqueada</li>
+        </ul>
+        <figcaption>Ejemplo ilustrativo con datos de ejemplo. El calendario por habitación es parte del PMS.</figcaption>
+      </figure>
+    </section>
+
+    <section class="sec wrap rc-split" aria-labelledby="h-ficha">
+      <div class="rc-head">
+        <h2 id="h-ficha" class="rv">Abre la reserva <em>y actúa</em></h2>
+        <p class="rv" style="--i:1">Confirma, haz check-in, cobra y emite el comprobante desde la reserva.</p>
+      </div>
+      <figure class="rc-panel rv" style="--i:2">
+        <div class="rc-card">
+          <p class="rc-card__name">Huésped de ejemplo</p>
+          <dl>
+            <div><dt>Habitación</dt><dd>101 · Matrimonial</dd></div>
+            <div><dt>Estadía</dt><dd>14 al 17 · 3 noches</dd></div>
+            <div><dt>Total</dt><dd>S/ 540</dd></div>
+            <div><dt>Saldo</dt><dd>S/ 270</dd></div>
+          </dl>
+          <ul class="rc-actions" aria-label="Acciones de la reserva">
+            <li>Confirmar</li><li>Check-in</li><li>Cobrar</li><li>Emitir comprobante</li>
+          </ul>
+        </div>
+        <figcaption>Ejemplo ilustrativo de la ficha de una reserva.</figcaption>
+      </figure>
+    </section>
+
+    <section class="sec wrap rc-split rc-split--flip" aria-labelledby="h-tar">
+      <div class="rc-head">
+        <h2 id="h-tar" class="rv">Tarifas según <em>habitación y ocupación</em></h2>
+        <p class="rv" style="--i:1">Define precios por tipo de habitación, número de huéspedes y fechas.</p>
+      </div>
+      <figure class="rc-panel rv" style="--i:2">
+        <div class="rc-scroll" tabindex="0" role="region" aria-label="Tabla de tarifas de ejemplo">
+          <table class="rc-table">
+            <thead><tr><th scope="col">Tipo / huéspedes</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Matrimonial</th><td>S/ 150</td><td>S/ 180</td><td>—</td></tr>
+              <tr><th scope="row">Doble estándar</th><td>S/ 170</td><td>S/ 200</td><td>—</td></tr>
+              <tr><th scope="row">Suite</th><td>S/ 280</td><td>S/ 320</td><td>S/ 360</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figcaption>Ejemplo ilustrativo de tarifas.</figcaption>
+      </figure>
+    </section>
+
+    <section class="sec wrap rc-split" aria-labelledby="h-disp">
+      <div class="rc-head">
+        <h2 id="h-disp" class="rv">Tú decides <em>cuántas habitaciones vender</em></h2>
+        <p class="rv" style="--i:1">Ajusta la disponibilidad de cada tipo de habitación por fechas.</p>
+      </div>
+      <figure class="rc-panel rc-panel--img rv" style="--i:2">
+        <div class="rc-scroll" tabindex="0" role="region" aria-label="Disponibilidad de ejemplo">
+          <img src="/assets/img/ui/disponibilidades.jpg" alt="Disponibilidad de ejemplo: habitaciones libres por tipo y por día de la semana." width="900" height="560" loading="lazy" decoding="async">
+        </div>
+        <figcaption>Ejemplo ilustrativo con datos de ejemplo.</figcaption>
+      </figure>
+    </section>
+
+    <section class="sec wrap rc-note" aria-labelledby="h-hora">
+      <div class="rc-head">
+        <h2 id="h-hora" class="rv">Early y late, <em>sin anotaciones sueltas</em></h2>
+        <p class="rv" style="--i:1">El cambio de hora y su cargo quedan registrados en la reserva.</p>
+      </div>
+    </section>
+
+    <section class="sec wrap faq2" aria-labelledby="h-faq">
+      <div class="faq2__side">
+        <span class="tag rv">Dudas comunes</span>
+        <h2 id="h-faq" class="h-big rv" style="--i:1"><span>Preguntas</span> <span>frecuentes</span></h2>
+      </div>
+      <div class="faq">
+        <details class="rv"><summary>¿Puedo registrar reservas por teléfono o WhatsApp?</summary><div class="ans">Sí. Recepción las registra y quedan en el calendario.</div></details>
+        <details class="rv"><summary>¿Las reservas de mi web llegan al sistema?</summary><div class="ans">Sí, con el motor de reservas. El huésped puede pagar con Niubiz o Izipay.</div></details>
+        <details class="rv"><summary>¿Se puede cobrar el early check-in?</summary><div class="ans">Sí. Se registra con cargo y requiere una reserva confirmada.</div></details>
+      </div>
+    </section>
+
+    <section class="cta cta--foto on-blue" aria-labelledby="h-cta">
+    <div class="wrap"><h2 id="h-cta" class="rv">Mira tu hotel <em>en este calendario</em></h2><p class="rv" style="--i:1">Una demo con tus tipos de habitación, sin compromiso.</p>
+      <div class="hero__cta rv" style="--i:2"><a class="btn btn--primary btn--lg" href="/solicitar-demo/" data-event="solicitud_demo" data-location="reservas_final">Agendar una demo</a></div></div>
+    <img class="cta__foto" src="/assets/img/fotos/checkin-tarjeta.jpg" alt="" width="1600" height="1067" loading="lazy">
+  </section>
+
+  </main>

@@ -1,10 +1,69 @@
-.pr-modes { padding-bottom: 0; }
 .pr-grid { display: grid; gap: 1rem; margin: 0; padding: 0; list-style: none; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
 .pr-grid li { padding: clamp(1.25rem, 2.5vw, 1.75rem); border-radius: 1.5rem; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-float); }
 .pr-grid h3 { margin: 0 0 .5rem; font-size: var(--text-h3); color: var(--text); }
 .pr-grid p { margin: 0; font-size: 1rem; color: var(--text-soft); }
 
-.pr-quote { max-width: 38rem; margin-inline: auto; scroll-margin-top: 6rem; }
-.pr-quote .formcard { margin: 0; }
-#planes { scroll-margin-top: 6rem; }
-.rc-hero .h-big { text-align: center; }
+.precios { --noche: #00213a; }
+.precios h2 { font-size: clamp(1.75rem, 1.2rem + 1.8vw, 2.75rem); font-weight: 400; letter-spacing: -.02em; color: var(--text); }
+.precios .bloque { margin-top: clamp(4.5rem, 10vw, 8.5rem); }
+.precios [hidden] { display: none; }
+.solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.portada { padding-top: clamp(6rem, 7vw, 6.5rem); }
+.precios .portada h1 { margin: 0; font-size: clamp(2.25rem, 1.4rem + 2.6vw, 3.25rem); font-weight: 300; line-height: 1.1; letter-spacing: -.03em; text-align: center; text-wrap: balance; color: var(--text); }
+.planes { display: grid; gap: 1.5rem; max-width: 62rem; margin: 2.5rem auto 0; }
+@media (min-width: 48rem) { .planes { grid-template-columns: 1fr 1fr; } .opcion > p:not([class]) { min-height: 3.2em; } }
+.opcion { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(1.5rem, 3.5vw, 2.75rem); border: 1px solid var(--tint-15); border-radius: 1rem; background: #fff; color: var(--text); }
+.opcion--medida { border-color: var(--noche); background: var(--noche); color: #fff; }
+.opcion h2, .opcion p { margin: 0; }
+.precios .opcion h2 { font-size: 2.25rem; color: inherit; }
+.opcion .opcion__precio { margin-block: .75rem .5rem; min-height: 3.75rem; }
+.opcion__precio strong { font-family: var(--font-title); font-weight: 500; font-size: 2.75rem; }
+.opcion .btn { margin-top: 1.25rem; }
+.opcion ul { display: grid; gap: .5rem; width: 100%; margin: 1.75rem 0 0; padding: 1.5rem 0 0 1.1rem; list-style: disc; border-top: 1px solid var(--tint-15); }
+.opcion--medida ul { border-color: rgb(255 255 255 / .2); }
+.precios .btn .btn__ic { display: none; }
+.precios .btn.btn { padding: 0 var(--px); }
+.precios .btn .btn__over { justify-content: center; padding: 0 var(--px); clip-path: inset(0); opacity: 0; transition: opacity .25s; }
+.precios .btn .btn__fill { inset: 0; opacity: 0; transition: opacity .25s; }
+.precios .btn:hover .btn__fill, .precios .btn:hover .btn__over, .precios .btn:focus-visible .btn__fill, .precios .btn:focus-visible .btn__over { opacity: 1; }
+
+.tarifario { width: 100%; margin-top: 2rem; border-collapse: collapse; table-layout: fixed; color: var(--text); }
+.tarifario th, .tarifario td { padding: 1rem .5rem; text-align: center; border-bottom: 1px solid var(--tint-15); font-weight: 400; }
+.tarifario tr > :first-child { width: 50%; text-align: left; padding-left: 0; }
+.tarifario thead th { padding-block: 1.25rem; font-family: var(--font-title); font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem); vertical-align: bottom; border-bottom: 2px solid var(--text); }
+.tarifario thead small { display: block; font-family: var(--font-body); font-size: 1rem; color: var(--text-soft); }
+.tarifario .tarifario__grupo th { width: auto; padding-top: 2rem; background: none; font-family: var(--font-title); font-size: 1.25rem; color: var(--text); text-align: left; }
+.tarifario .si { display: inline-block; width: .9rem; height: .5rem; border-left: 2.5px solid var(--vertical-accent); border-bottom: 2.5px solid var(--vertical-accent); transform: rotate(-45deg); }
+.tarifario .no { color: var(--text-muted); }
+@media (max-width: 40rem) {
+  .tarifario th, .tarifario td { padding-inline: .2rem; }
+  .tarifario tr > :first-child { width: 36%; }
+  .tarifario thead small { white-space: nowrap; }
+}
+
+.camino { display: grid; gap: 2.5rem; }
+@media (min-width: 62rem) { .camino { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; } }
+.camino > div p { margin: .75rem 0 0; font-size: 1.125rem; color: var(--text-soft); }
+.camino ol { margin: 0; padding: 0; list-style: none; counter-reset: paso; }
+.camino li { position: relative; padding: 0 0 2.25rem 4rem; counter-increment: paso; }
+.camino li::before { content: counter(paso); position: absolute; left: 0; top: -.35rem; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; border: 2px solid var(--vertical-accent); color: var(--vertical-accent); font-weight: 600; background: #fff; }
+.camino li:not(:last-child)::after { content: ""; position: absolute; left: calc(1.25rem - 1px); top: 2.3rem; bottom: .5rem; border-left: 2px solid var(--tint-15); }
+.camino li:last-child { padding-bottom: 0; }
+.camino li:last-child::before { background: var(--vertical-accent); color: #fff; }
+.camino h3 { margin: 0; font-size: 1.375rem; font-weight: 500; color: var(--text); }
+.camino li p { margin: .25rem 0 0; color: var(--text-soft); }
+
+.precios .faq2 { padding-block: 0; }
+.precios .faq2 .faq summary { grid-template-columns: 1fr auto; }
+.precios .faq2 .faq summary::before { content: none; }
+@media (min-width: 62rem) { .precios .faq2 { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; } }
+
+.contacto { display: grid; overflow: hidden; margin-bottom: 4rem; padding: 0; border-radius: 1rem; background: var(--tint-6); scroll-margin-top: 6rem; }
+@media (min-width: 62rem) { .contacto { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.contacto > img { width: 100%; height: 100%; min-height: 14rem; object-fit: cover; object-position: 60% 50%; }
+.contacto__form { padding: clamp(1.5rem, 4vw, 3.5rem); }
+.contacto form { display: grid; gap: 1rem; margin-top: 1.75rem; }
+@media (min-width: 40rem) { .contacto form { grid-template-columns: 1fr 1fr; } .contacto__ancho { grid-column: 1 / -1; } }
+.contacto .field input, .contacto .field select { background: #fff; }
+.contacto .sent:not(:empty) { margin: 0; }
